@@ -42,6 +42,10 @@ What these skills read, write and send:
 - **Press Check.** Reads the public pages of the site being checked. Its optional scripts, kept outside this plugin in `tools/press-check`, run on the person's own computer.
 - **Gimongo LLC.** Receives nothing. The skills include no analytics, tracking or calls to Gimongo services. See the [privacy note](https://gimongo.com/labs/privacy/).
 
+## Privacy
+
+[Privacy policy](https://gimongo.com/labs/privacy/): the skills collect nothing, and Gimongo LLC receives nothing.
+
 ## Design services
 
 If you'd like a hand taking your site further, Gimongo offers professional design services, from a focused crit to hands-on polish for a higher level of finish. We'd be glad to hear from you at hello@gimongo.com.
