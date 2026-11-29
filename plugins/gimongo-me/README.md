@@ -33,6 +33,15 @@ Open this repository in the agent; its root `AGENTS.md` points to the skill. Liv
 5. **Riff and mark up:** "make it louder", "bigger photos", "B with A's type". Each change is a new proof.
 6. **Press check, then go to press:** a published link in seconds, or your own domain in about 20 minutes.
 
+## Data and services
+
+What these skills read, write and send:
+
+- **Personal data.** The Gimongo Me interview asks for the person's own details for their site: name, what they do, a contact email or link, a short bio and photos. These go into the site's files in the person's own workspace (a Claude artifact, their repository, or files they download). Nothing is stored anywhere else.
+- **Publishing.** Only when the person says "go to press", the site is published to the host they choose and sign in to themselves, for example Claude artifacts, Cloudflare Pages, Netlify or GitHub Pages. Their domain provider is involved only if they connect their own domain.
+- **Press Check.** Reads the public pages of the site being checked. Its optional scripts, kept outside this plugin in `tools/press-check`, run on the person's own computer.
+- **Gimongo LLC.** Receives nothing. The skills include no analytics, tracking or calls to Gimongo services. See the [privacy note](https://gimongo.com/labs/privacy/).
+
 ## Design services
 
 If you'd like a hand taking your site further, Gimongo offers professional design services, from a focused crit to hands-on polish for a higher level of finish. We'd be glad to hear from you at hello@gimongo.com.
