@@ -22,6 +22,10 @@ Made for busy creatives and consultants who want a site they own instead of a pl
 - **ChatGPT:** add `SKILL.md` and the `references` files to a custom GPT or project. Proofs arrive as files rather than live links.
 - **Codex and other agents:** they read `AGENTS.md` and follow the same steps, with a branch per proof.
 
+## Design services
+
+If you'd like a hand taking your site further, Gimongo offers professional design services, from a focused crit to hands-on polish for a higher level of finish. We'd be glad to hear from you at hello@gimongo.com.
+
 ## License
 
 Created by Gimongo LLC. Licensed under CC BY 4.0 (`LICENSE`): share and adapt it, with credit. Provided as is, without warranty.

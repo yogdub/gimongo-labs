@@ -22,6 +22,8 @@ Shareable projects from [Gimongo](https://gimongo.com), the design studio led by
 
 Issues and ideas: [GitHub Issues](https://github.com/gimongo/labs/issues). Anything else: labs@gimongo.com.
 
+Interested in professional design services for a site made with these tools, from a crit to hands-on polish? We'd be glad to hear from you at hello@gimongo.com.
+
 ## License
 
 Created by Gimongo LLC. Written material is licensed under CC BY 4.0 and code under MIT unless a project says otherwise; see `LICENSE.md` and each project's folder. Provided as is, without warranty.

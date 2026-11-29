@@ -33,6 +33,10 @@ Point the agent at `plugins/gimongo-me/skills/gimongo-me/AGENTS.md`. Live proof 
 5. **Riff and mark up:** "make it louder", "bigger photos", "B with A's type". Each change is a new proof.
 6. **Press check, then go to press:** a published link in seconds, or your own domain in about 20 minutes.
 
+## Design services
+
+If you'd like a hand taking your site further, Gimongo offers professional design services, from a focused crit to hands-on polish for a higher level of finish. We'd be glad to hear from you at hello@gimongo.com.
+
 ## License and responsibility
 
 Created by Gimongo LLC. The written method (each skill's `SKILL.md`, `README.md`, `AGENTS.md` and `references/`) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share and adapt it, with credit. The Press Check scripts are licensed under MIT. See the license files in each skill folder and the repository's `LICENSE.md`.
