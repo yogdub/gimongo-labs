@@ -4,7 +4,7 @@
   "description": "Your site, proofed on your phone and launched as your own. Gimongo Me (a phone-first studio session that proofs and publishes owned sites) and Press Check (a pre-publish review that catches drift).",
   "author": {
     "name": "Gimongo LLC",
-    "url": "https://gimongo.pages.dev"
+    "url": "https://gimongo.com"
   },
   "homepage": "https://github.com/gimongo/labs/tree/main/plugins/gimongo-me",
   "license": "CC-BY-4.0 AND MIT",

@@ -39,6 +39,6 @@ Created by Gimongo LLC. The written method (each skill's `SKILL.md`, `README.md`
 
 Provided as is, without warranty. Sites made with these skills belong to the people who make them, who own and are responsible for their sites, accounts, content and any visitor data. Gimongo LLC doesn't operate, host or maintain them. An optional credit line, "Made with the Gimongo method", is offered and never required.
 
-This is a beta. Feedback and issues are welcome in [Issues](https://github.com/gimongo/labs/issues).
+This is a beta. Feedback and issues are welcome in [Issues](https://github.com/gimongo/labs/issues), or at labs@gimongo.com.
 
-Built on the method behind [Gimongo](https://gimongo.pages.dev).
+Built on the method behind [Gimongo](https://gimongo.com).

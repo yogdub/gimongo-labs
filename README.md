@@ -1,6 +1,6 @@
 # Gimongo Labs
 
-Shareable projects from [Gimongo](https://gimongo.pages.dev), the design studio led by Greg Wong. Methods and tools from real client and studio work, released for anyone to use and adapt.
+Shareable projects from [Gimongo](https://gimongo.com), the design studio led by Greg Wong. Methods and tools from real client and studio work, released for anyone to use and adapt.
 
 ## Projects
 
@@ -17,6 +17,10 @@ Shareable projects from [Gimongo](https://gimongo.pages.dev), the design studio 
 ```
 
 **Claude app or claude.ai:** download a project's zips from [Releases](https://github.com/gimongo/labs/releases) and upload them in Settings, then Capabilities, then Skills.
+
+## Contact
+
+Issues and ideas: [GitHub Issues](https://github.com/gimongo/labs/issues). Anything else: labs@gimongo.com.
 
 ## License
 

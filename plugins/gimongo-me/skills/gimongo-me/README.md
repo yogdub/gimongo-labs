@@ -4,7 +4,7 @@
 
 A studio session in a skill. Say "Gimongo me a site", answer seven plain questions, and get two or three working versions of your site to choose from. Riff on them in plain words. Nothing goes live until you say "go to press".
 
-Made for busy creatives and consultants who want a site they own instead of a platform profile. Built on the method behind [Gimongo](https://gimongo.pages.dev).
+Made for busy creatives and consultants who want a site they own instead of a platform profile. Built on the method behind [Gimongo](https://gimongo.com).
 
 ## How it works
 
