@@ -4,10 +4,12 @@ A snapshot records what a visitor can reach and read. Compare the preview with t
 
 ## With scripts (Claude Code, or any agent that can run Node and Playwright)
 
+The scripts live in the Gimongo Labs repository, at https://github.com/yogdub/gimongo-labs/tree/main/tools/press-check, under MIT. Download `snapshot.cjs` and `diff.cjs` into a working folder. If you can't download them, use the steps without scripts below.
+
 ```bash
-node scripts/snapshot.cjs https://preview.example.com preview.json
-node scripts/snapshot.cjs https://example.com live.json
-node scripts/diff.cjs live.json preview.json
+node snapshot.cjs https://preview.example.com preview.json
+node snapshot.cjs https://example.com live.json
+node diff.cjs live.json preview.json
 ```
 
 `snapshot.cjs` crawls same-site pages from the start URL (up to 40) at phone and desktop widths and records, per page: status, title, description, share image, headings, navigation items, every internal link and whether it resolves (page and anchor), buttons and calls to action, and text blocks. It also flags, across the site: broken links and anchors, vague button labels, sentences repeated within or across pages (ignoring shared header, footer and form text), phrases repeated in neighboring elements, generic wording, and measurable dated patterns from `currency.md` (carousels, preloaders, pop-ups on load, cookie banners, desktop hamburger menus, scroll-jacking or parallax, icon fonts, justified or long centered text, small body text, glassmorphism, gradient text, content hidden until it animates, dated opening lines). Visual judgments the script can't make, such as stock photography or generic illustration, stay with you. It checks the redirects of any URL listed with `--also`, for example old pages that should now redirect.

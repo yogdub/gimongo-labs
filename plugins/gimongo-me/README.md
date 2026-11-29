@@ -22,7 +22,7 @@ Two Claude skills by Gimongo LLC for creatives and consultants who want a site t
 Or copy `plugins/gimongo-me/skills/gimongo-me` and `plugins/gimongo-me/skills/press-check` into your project's `.claude/skills/` folder.
 
 **Other agents (Codex and others)**
-Point the agent at `plugins/gimongo-me/skills/gimongo-me/AGENTS.md`. Live proof links work best in Claude; elsewhere proofs arrive as files or branch previews.
+Open this repository in the agent; its root `AGENTS.md` points to the skill. Live proof links work best in Claude; elsewhere proofs arrive as files or branch previews.
 
 ## How it works
 
@@ -39,7 +39,7 @@ If you'd like a hand taking your site further, Gimongo offers professional desig
 
 ## License and responsibility
 
-Created by Gimongo LLC. The written method (each skill's `SKILL.md`, `README.md`, `AGENTS.md` and `references/`) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share and adapt it, with credit. The Press Check scripts are licensed under MIT. See the license files in each skill folder and the repository's `LICENSE.md`.
+Created by Gimongo LLC. The written method (each skill's `SKILL.md`, `README.md` and `references/`) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share and adapt it, with credit. The Press Check scripts are licensed under MIT. See the license files in each skill folder and the repository's `LICENSE.md`.
 
 Provided as is, without warranty. Sites made with these skills belong to the people who make them, who own and are responsible for their sites, accounts, content and any visitor data. Gimongo LLC doesn't operate, host or maintain them. An optional credit line, "Made with the Gimongo method", is offered and never required.
 

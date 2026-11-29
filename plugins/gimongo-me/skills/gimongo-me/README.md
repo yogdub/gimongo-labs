@@ -20,7 +20,7 @@ Made for busy creatives and consultants who want a site they own instead of a pl
 - **Claude (app or web):** upload this folder as a custom skill, then start a chat with "Gimongo me".
 - **Claude Code:** place this folder in `.claude/skills/`, or install from its repository.
 - **ChatGPT:** add `SKILL.md` and the `references` files to a custom GPT or project. Proofs arrive as files rather than live links.
-- **Codex and other agents:** they read `AGENTS.md` and follow the same steps, with a branch per proof.
+- **Codex and other agents:** point them at `SKILL.md`, or open the Gimongo Labs repository, whose `AGENTS.md` leads them here. Same steps, with a branch per proof.
 
 ## Design services
 

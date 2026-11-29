@@ -1,13 +1,13 @@
 {
   "name": "gimongo-me",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Your site, proofed on your phone and launched as your own. Gimongo Me (a phone-first studio session that proofs and publishes owned sites) and Press Check (a pre-publish review that catches drift).",
   "author": {
     "name": "Gimongo LLC",
     "url": "https://gimongo.com"
   },
   "homepage": "https://github.com/yogdub/gimongo-labs/tree/main/plugins/gimongo-me",
-  "license": "CC-BY-4.0 AND MIT",
+  "license": "CC-BY-4.0",
   "keywords": [
     "website",
     "portfolio",
