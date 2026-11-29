@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// Copyright (c) 2026 Gimongo LLC
+// SPDX-License-Identifier: MIT
 // Press Check diff: what a run changed between two snapshots.
 // Usage: node diff.cjs <before.json> <after.json>
 const fs = require('fs');

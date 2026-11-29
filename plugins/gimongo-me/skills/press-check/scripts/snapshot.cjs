@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+// Copyright (c) 2026 Gimongo LLC
+// SPDX-License-Identifier: MIT
 // Press Check snapshot: what a visitor can reach and read.
 // Usage: node snapshot.cjs <start-url> [out.json] [--also /old-path,/other] [--max 40]
 // Needs Playwright (require('playwright')). Read-only: it only loads pages.
