@@ -1,0 +1,44 @@
+# Gimongo Me
+
+*Your site, proofed on your phone and launched as your own.*
+
+Two Claude skills by Gimongo LLC for creatives and consultants who want a site they own instead of a platform profile.
+
+- **Gimongo Me** is a studio session. Say "Gimongo me a site", answer seven plain questions, and get two or three working versions of your site to choose from. Riff on them in plain words. Nothing goes live until you say "go to press".
+- **Press Check** inspects a site before it goes live: vision, navigation, hierarchy, content and voice, offer clarity, accessibility and speed, and whether it looks tastefully modern. It catches drift from piecemeal edits and returns Ready, Ready with notes, or Hold. Gimongo Me runs it before every press, and it works on any site.
+
+## Install
+
+**Claude app (phone or desktop) or claude.ai**
+1. Download `gimongo-me.zip` and `press-check.zip` from the [releases page](https://github.com/gimongo/labs/releases).
+2. In Claude, open Settings, then Capabilities, then Skills, and upload both.
+3. Start a chat with "Gimongo me".
+
+**Claude Code**
+```
+/plugin marketplace add gimongo/labs
+/plugin install gimongo-me@gimongo-labs
+```
+Or copy `plugins/gimongo-me/skills/gimongo-me` and `plugins/gimongo-me/skills/press-check` into your project's `.claude/skills/` folder.
+
+**Other agents (Codex and others)**
+Point the agent at `plugins/gimongo-me/skills/gimongo-me/AGENTS.md`. Live proof links work best in Claude; elsewhere proofs arrive as files or branch previews.
+
+## How it works
+
+1. **Interview:** seven questions, by voice or text, plus your photos.
+2. **Your shape:** Practitioner, Studio or Practice, placed by what proves you and how loud your voice is.
+3. **Proofs:** two or three complete, working sites, each on its own link.
+4. **Proof sheet:** every proof side by side, ready to share with friends.
+5. **Riff and mark up:** "make it louder", "bigger photos", "B with A's type". Each change is a new proof.
+6. **Press check, then go to press:** a published link in seconds, or your own domain in about 20 minutes.
+
+## License and responsibility
+
+Created by Gimongo LLC. The written method (each skill's `SKILL.md`, `README.md`, `AGENTS.md` and `references/`) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share and adapt it, with credit. The Press Check scripts are licensed under MIT. See the license files in each skill folder and the repository's `LICENSE.md`.
+
+Provided as is, without warranty. Sites made with these skills belong to the people who make them, who own and are responsible for their sites, accounts, content and any visitor data. Gimongo LLC doesn't operate, host or maintain them. An optional credit line, "Made with the Gimongo method", is offered and never required.
+
+This is a beta. Feedback and issues are welcome in [Issues](https://github.com/gimongo/labs/issues).
+
+Built on the method behind [Gimongo](https://gimongo.pages.dev).

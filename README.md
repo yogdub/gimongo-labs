@@ -1,2 +1,23 @@
-# gimongo-labs
-Projects, tools, skills and playbooks from Gimongo’s AI-native studio practice, shared for you to try and adapt.
+# Gimongo Labs
+
+Shareable projects from [Gimongo](https://gimongo.pages.dev), the design studio led by Greg Wong. Methods and tools from real client and studio work, released for anyone to use and adapt.
+
+## Projects
+
+| Project | What it is | Status |
+| --- | --- | --- |
+| [Gimongo Me](plugins/gimongo-me) | Two Claude skills: a phone-first studio session that proofs and publishes a site you own, and Press Check, a pre-publish review that catches drift | 0.1 beta |
+
+## Install
+
+**Claude Code:** add the catalog once, then install any project.
+```
+/plugin marketplace add gimongo/labs
+/plugin install gimongo-me@gimongo-labs
+```
+
+**Claude app or claude.ai:** download a project's zips from [Releases](https://github.com/gimongo/labs/releases) and upload them in Settings, then Capabilities, then Skills.
+
+## License
+
+Created by Gimongo LLC. Written material is licensed under CC BY 4.0 and code under MIT unless a project says otherwise; see `LICENSE.md` and each project's folder. Provided as is, without warranty.

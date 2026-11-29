@@ -1,0 +1,18 @@
+{
+  "name": "gimongo-labs",
+  "owner": {
+    "name": "Gimongo LLC",
+    "url": "https://gimongo.pages.dev"
+  },
+  "metadata": {
+    "description": "Shareable projects from Gimongo Labs."
+  },
+  "plugins": [
+    {
+      "name": "gimongo-me",
+      "source": "./plugins/gimongo-me",
+      "description": "Gimongo Me and Press Check: proof a site on your phone, check it, and launch it as your own.",
+      "version": "0.1.0"
+    }
+  ]
+}
