@@ -1,5 +1,7 @@
 # Gimongo Labs
 
+See the projects at [gimongo.com/labs](https://gimongo.com/labs/).
+
 Shareable projects from [Gimongo](https://gimongo.com), the design studio led by Greg Wong. Methods and tools from real client and studio work, released for anyone to use and adapt.
 
 ## Projects
@@ -12,15 +14,15 @@ Shareable projects from [Gimongo](https://gimongo.com), the design studio led by
 
 **Claude Code:** add the catalog once, then install any project.
 ```
-/plugin marketplace add gimongo/labs
+/plugin marketplace add yogdub/gimongo-labs
 /plugin install gimongo-me@gimongo-labs
 ```
 
-**Claude app or claude.ai:** download a project's zips from [Releases](https://github.com/gimongo/labs/releases) and upload them in Settings, then Capabilities, then Skills.
+**Claude app or claude.ai:** download a project's zips from [Releases](https://github.com/yogdub/gimongo-labs/releases) and upload them in Settings, then Capabilities, then Skills.
 
 ## Contact
 
-Issues and ideas: [GitHub Issues](https://github.com/gimongo/labs/issues). Anything else: labs@gimongo.com.
+Issues and ideas: [GitHub Issues](https://github.com/yogdub/gimongo-labs/issues). Anything else: labs@gimongo.com.
 
 Interested in professional design services for a site made with these tools, from a crit to hands-on polish? We'd be glad to hear from you at hello@gimongo.com.
 

@@ -10,13 +10,13 @@ Two Claude skills by Gimongo LLC for creatives and consultants who want a site t
 ## Install
 
 **Claude app (phone or desktop) or claude.ai**
-1. Download `gimongo-me.zip` and `press-check.zip` from the [releases page](https://github.com/gimongo/labs/releases).
+1. Download `gimongo-me.zip` and `press-check.zip` from the [releases page](https://github.com/yogdub/gimongo-labs/releases).
 2. In Claude, open Settings, then Capabilities, then Skills, and upload both.
 3. Start a chat with "Gimongo me".
 
 **Claude Code**
 ```
-/plugin marketplace add gimongo/labs
+/plugin marketplace add yogdub/gimongo-labs
 /plugin install gimongo-me@gimongo-labs
 ```
 Or copy `plugins/gimongo-me/skills/gimongo-me` and `plugins/gimongo-me/skills/press-check` into your project's `.claude/skills/` folder.
@@ -43,6 +43,6 @@ Created by Gimongo LLC. The written method (each skill's `SKILL.md`, `README.md`
 
 Provided as is, without warranty. Sites made with these skills belong to the people who make them, who own and are responsible for their sites, accounts, content and any visitor data. Gimongo LLC doesn't operate, host or maintain them. An optional credit line, "Made with the Gimongo method", is offered and never required.
 
-This is a beta. Feedback and issues are welcome in [Issues](https://github.com/gimongo/labs/issues), or at labs@gimongo.com.
+This is a beta. Feedback and issues are welcome in [Issues](https://github.com/yogdub/gimongo-labs/issues), or at labs@gimongo.com.
 
 Built on the method behind [Gimongo](https://gimongo.com).
