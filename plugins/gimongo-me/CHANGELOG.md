@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.2 (beta)
+
+- Directory listing details: display name, description, and links to the homepage, docs, support, privacy and license.
+
 ## 0.1.1 (beta)
 
 - Ready for the Claude plugin directory: the plugin now holds only Markdown, JSON and its icon. Press Check's optional scripts moved to `tools/press-check/` in the Gimongo Labs repo, and the agent guide moved to the repo's root `AGENTS.md`.

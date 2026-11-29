@@ -1,12 +1,18 @@
 {
   "name": "gimongo-me",
-  "version": "0.1.1",
-  "description": "Your site, proofed on your phone and launched as your own. Gimongo Me (a phone-first studio session that proofs and publishes owned sites) and Press Check (a pre-publish review that catches drift).",
+  "displayName": "Gimongo Me",
+  "version": "0.1.2",
+  "description": "Your site, proofed on your phone and launched as your own. Answer seven plain questions, choose from two or three working versions of your site, and riff in plain words. Press Check reviews every change before anything goes live.",
   "author": {
     "name": "Gimongo LLC",
     "url": "https://gimongo.com"
   },
-  "homepage": "https://github.com/yogdub/gimongo-labs/tree/main/plugins/gimongo-me",
+  "homepage": "https://gimongo.com/labs/gimongo-me/",
+  "repository": "https://github.com/yogdub/gimongo-labs",
+  "documentationUrl": "https://github.com/yogdub/gimongo-labs/tree/main/plugins/gimongo-me#readme",
+  "supportUrl": "https://github.com/yogdub/gimongo-labs/issues",
+  "privacyPolicyUrl": "https://gimongo.com/labs/privacy/",
+  "termsOfServiceUrl": "https://github.com/yogdub/gimongo-labs/blob/main/LICENSE.md",
   "license": "CC-BY-4.0",
   "keywords": [
     "website",
