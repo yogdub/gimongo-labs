@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3 (beta)
+
+- Removed the design services offer from the skill and READMEs. A plain credit line now points to the project page on gimongo.com.
+
 ## 0.1.2 (beta)
 
 - Directory listing details: display name, description, and links to the homepage, docs, support, privacy and license.

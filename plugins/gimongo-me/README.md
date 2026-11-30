@@ -46,13 +46,13 @@ What these skills read, write and send:
 
 [Privacy policy](https://gimongo.com/labs/privacy/): the skills collect nothing, and Gimongo LLC receives nothing.
 
-## Design services
+## About
 
-If you'd like a hand taking your site further, Gimongo offers professional design services, from a focused crit to hands-on polish for a higher level of finish. We'd be glad to hear from you at hello@gimongo.com.
+Made by [Gimongo](https://gimongo.com), an independent design studio. Learn more about the project at [gimongo.com/labs/gimongo-me](https://gimongo.com/labs/gimongo-me/).
 
 ## License and responsibility
 
-Created by Gimongo LLC. The written method (each skill's `SKILL.md`, `README.md` and `references/`) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share and adapt it, with credit. The Press Check scripts are licensed under MIT. See the license files in each skill folder and the repository's `LICENSE.md`.
+Created by Gimongo LLC. The written method (each skill's `SKILL.md`, `README.md` and `references/`) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share and adapt it, with credit. The optional Press Check scripts, kept in `tools/press-check`, are licensed under MIT. See the license files and the repository's `LICENSE.md`.
 
 Provided as is, without warranty. Sites made with these skills belong to the people who make them, who own and are responsible for their sites, accounts, content and any visitor data. Gimongo LLC doesn't operate, host or maintain them. An optional credit line, "Made with the Gimongo method", is offered and never required.
 

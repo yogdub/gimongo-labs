@@ -33,9 +33,9 @@ For crawl evidence, use `snapshot.cjs` and `diff.cjs` from [`tools/press-check`]
 
 [Privacy policy](https://gimongo.com/labs/privacy/): the skills collect nothing, and Gimongo LLC receives nothing.
 
-## Design services
+## About
 
-Want an editor's eye on your site from a person? Gimongo offers professional design services and crits. We'd be glad to hear from you at hello@gimongo.com.
+Made by [Gimongo](https://gimongo.com), an independent design studio. Learn more about the project, including a real report, at [gimongo.com/labs/press-check](https://gimongo.com/labs/press-check/).
 
 ## License and responsibility
 

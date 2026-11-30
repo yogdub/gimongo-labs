@@ -22,9 +22,9 @@ Made for busy creatives and consultants who want a site they own instead of a pl
 - **ChatGPT:** add `SKILL.md` and the `references` files to a custom GPT or project. Proofs arrive as files rather than live links.
 - **Codex and other agents:** point them at `SKILL.md`, or open the Gimongo Labs repository, whose `AGENTS.md` leads them here. Same steps, with a branch per proof.
 
-## Design services
+## About
 
-If you'd like a hand taking your site further, Gimongo offers professional design services, from a focused crit to hands-on polish for a higher level of finish. We'd be glad to hear from you at hello@gimongo.com.
+Made by [Gimongo](https://gimongo.com), an independent design studio. Learn more about the project at [gimongo.com/labs/gimongo-me](https://gimongo.com/labs/gimongo-me/).
 
 ## License
 
