@@ -19,6 +19,8 @@ Two Claude skills by Gimongo LLC for creatives and consultants who want a site t
 /plugin marketplace add yogdub/gimongo-labs
 /plugin install gimongo-me@gimongo-labs
 ```
+Already have a site? Install Press Check alone with `/plugin install press-check@gimongo-labs`.
+
 Or copy `plugins/gimongo-me/skills/gimongo-me` and `plugins/gimongo-me/skills/press-check` into your project's `.claude/skills/` folder.
 
 **Other agents (Codex and others)**

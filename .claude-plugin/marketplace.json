@@ -12,7 +12,31 @@
       "name": "gimongo-me",
       "source": "./plugins/gimongo-me",
       "description": "Gimongo Me and Press Check: proof a site on your phone, check it, and launch it as your own.",
-      "version": "0.1.0"
+      "version": "0.1.2"
+    },
+    {
+      "name": "press-check",
+      "source": "./plugins/gimongo-me/skills/press-check",
+      "strict": false,
+      "skills": [
+        "./"
+      ],
+      "version": "0.1.2",
+      "description": "Press Check on its own: a pre-publish review for any site. Reads every change since you last published and returns Ready, Ready with notes, or Hold, with up to three fixes.",
+      "author": {
+        "name": "Gimongo LLC",
+        "url": "https://gimongo.com"
+      },
+      "homepage": "https://gimongo.com/labs/press-check/",
+      "repository": "https://github.com/yogdub/gimongo-labs",
+      "license": "CC-BY-4.0",
+      "keywords": [
+        "website",
+        "review",
+        "design",
+        "accessibility",
+        "publishing"
+      ]
     }
   ]
 }

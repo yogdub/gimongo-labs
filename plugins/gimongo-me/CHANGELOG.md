@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- Press Check installs on its own in Claude Code: `/plugin install press-check@gimongo-labs`. It reads the same skill folder, so there is one copy to maintain.
+- Marketplace entry for gimongo-me now matches its manifest version (0.1.2).
+
 ## 0.1.2 (beta)
 
 - Directory listing details: display name, description, and links to the homepage, docs, support, privacy and license.

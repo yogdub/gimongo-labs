@@ -7,7 +7,7 @@ Works on any site. Gimongo Me runs it before every press. Start with `SKILL.md`.
 ## Use it
 
 - **Claude (app or web):** upload this folder as a custom skill, then ask for a "press check".
-- **Claude Code:** place this folder in `.claude/skills/`. The optional scripts live in the Gimongo Labs repo under `tools/press-check` and need Node and Playwright: `node snapshot.cjs <url> out.json`, then `node diff.cjs before.json after.json`.
+- **Claude Code:** `/plugin marketplace add yogdub/gimongo-labs`, then `/plugin install press-check@gimongo-labs`. Or place this folder in `.claude/skills/`. The optional scripts live in the Gimongo Labs repo under `tools/press-check` and need Node and Playwright: `node snapshot.cjs <url> out.json`, then `node diff.cjs before.json after.json`.
 - **Other agents:** point them at `SKILL.md`.
 
 ## License
