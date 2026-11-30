@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5 (beta)
+
+- The proof sheet becomes the session's home (`references/proof-sheet.md`): one compact page, updated at every step, with where they are, their vision, each proof as a small visual card with its link, the proof log, press steps, and a copy of the session to resume in a new chat with "Gimongo me, resume". Includes a ready-to-fill template.
+
 ## 0.1.4 (beta)
 
 - Own press walkthrough (`references/own-press.md`): a free Cloudflare account, uploading the site to Pages with no GitHub, and either a new domain from Cloudflare or bringing one from GoDaddy, Squarespace or elsewhere, with email and DNSSEC checks. GitHub and Claude Code are offered afterwards for easier updates.

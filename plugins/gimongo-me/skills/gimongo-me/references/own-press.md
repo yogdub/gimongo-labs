@@ -18,6 +18,8 @@ Then ask: **"Do you already own a domain? If so, where did you buy it?"** Their 
 
 Menus and labels change often. Describe what to look for ("a button that says something like Create"), not exact pixel positions, and trust their screenshot over this file.
 
+As you go, add each step below to the proof sheet's press steps with its link, and mark it done when they confirm it. If the chat is lost mid-way, the sheet shows exactly where they stopped.
+
 ## Step 1 · A free Cloudflare account
 
 1. Go to cloudflare.com and choose Sign up. The free plan is enough.

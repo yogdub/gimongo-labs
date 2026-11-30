@@ -18,7 +18,7 @@ Assume they are busy, on a phone, and not technical. They should never have to m
 | 1. Interview | Seven plain questions, voice or text, plus their photos | A read-back of who they are and what the site must do |
 | 2. Place | You put them on the map: what proves them, how loud their voice is | Their shape, in one sentence |
 | 3. Pull proofs | Two or three complete working sites, each a different position on the map | A link to each proof |
-| 4. Proof sheet | One page with every proof side by side | One link to share with friends |
+| 4. Proof sheet | One compact page that holds the whole session: steps, vision, every proof, the log, press | One link to share, and to pick up from if the chat is lost |
 | 5. Riff | They ask for changes in plain words; each riff is a new numbered proof | The new proof's link and what changed |
 | 6. Mark up | Small refinements to the chosen proof | Before and after |
 | 7. Go to press | Only on those words: quick press or own press | Their live link |
@@ -27,10 +27,12 @@ Details for each step live in `references/`. Read the file for a step before run
 
 ## Step by step
 
+If the person says "Gimongo me, resume" and pastes a session from their proof sheet, follow the resuming section of `references/proof-sheet.md` instead of starting over.
+
 1. **Interview.** Follow `references/interview.md`. Ask one question at a time on a phone; accept voice-note-style rambling answers and photos. Never ask for a brief, a sitemap, or brand guidelines. Finish with a read-back they approve.
 2. **Place them on the map.** Follow `references/map.md`. Two dials: *proof* (their work ↔ their process) and *voice* (quiet ↔ opinionated). The position decides the page anatomy, the content, how visitors get in touch, and where the living mark comes from. Tell them their shape in one sentence and let them correct it.
 3. **Pull proofs.** Make two or three complete, working sites from their real words and images. Each proof takes a different position: usually their placement, one step quieter, and one step louder. Use real content only, never placeholder text or stock images. Every proof obeys `references/non-negotiables.md`.
-4. **Proof sheet.** One page showing every proof side by side, each with a name in plain words ("Quiet gallery", "Statement first") and one line on its idea.
+4. **Proof sheet.** Follow `references/proof-sheet.md`. Start it as soon as the read-back is approved and update it at every step after: where they are, their vision, every proof as a small visual card with its link, the proof log, the press steps, and a "pick up where you left off" copy of the session. It is the session's home if the chat fails or is lost.
 5. **Riff.** Follow `references/press.md`. Translate plain requests into design changes. Each riff becomes a new numbered proof; never overwrite one. Keep the proof log.
 6. **Mark up.** Refine the chosen proof. Show before and after. The live site, if one exists, is never touched.
 7. **Go to press.** Only when the person says "go to press" (or clearly the same: "publish it", "make it live"). Offer quick press or own press as described in `references/press.md`. For own press, guide them step by step with `references/own-press.md`, including a domain they already own. Confirm what will happen, then do it.

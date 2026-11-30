@@ -7,7 +7,7 @@ Use these words with the person. They come from a small print house: you proof a
 | **Gimongo me** | Start a session |
 | **A Gimongo creative** | The person whose site it is |
 | **Proof** | A complete, working version of the site, on its own link |
-| **Proof sheet** | One page with every proof side by side |
+| **Proof sheet** | One page with your whole session: every proof side by side, your vision, and where you are |
 | **Riff** | A change asked for in plain words, which becomes a new proof |
 | **Mark up** | Small refinements to the chosen proof |
 | **Go to press** | Publish. Nothing else publishes. |

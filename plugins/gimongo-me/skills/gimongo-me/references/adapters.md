@@ -5,7 +5,7 @@ The method is the same everywhere. Only the place proofs live, and how pressing 
 ## Claude app (chat, phone or desktop) · flagship
 
 - **Proofs:** publish each proof as an artifact page, so it has its own link the person can open and share. Self-contained HTML, CSS and a little JavaScript; images compressed and embedded, or uploaded as artifact assets when large. Keep each page well under the artifact size limit.
-- **Proof sheet:** one artifact page linking every proof, with names and one line each.
+- **Proof sheet:** one artifact page that holds the whole session, from `proof-sheet.md`. Publish it after the read-back and republish to the same link at every step.
 - **Riffs:** each riff publishes a new artifact; earlier proofs keep their links.
 - **Quick press:** the chosen proof's artifact link is the live site. Remind them it's private until they share it from the page's Share menu.
 - **Own press:** package the chosen proof as one zip with the press notes, then walk them through `own-press.md`: a free Cloudflare account, uploading the zip to Pages, and a new or existing domain. No GitHub needed. Offer GitHub and Claude Code once, afterwards, for easier updates.
