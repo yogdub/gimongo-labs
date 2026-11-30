@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.11 (beta)
+
+- Copy quality: a slop check for machine-writing shapes, words and punctuation; plain, considered and bold options for key lines; evidence over decoration; and 1 to 5 scores on sounds like me, right idea and feels finished, with anything at 3 or below dug into and every key section at 4 or 5 before copy is ready. Scores show on the proof sheet.
+
 ## 0.1.10 (beta)
 
 - Voice (`references/voice.md`): listen for nuance in their words and ideas, prefer accurately captured voice answers, and a copy review that asks sharp follow-up questions on any off-tone section until their raw words are captured. The proof sheet keeps confirmed phrases as "Your words".

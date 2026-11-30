@@ -34,7 +34,7 @@ Gimongo Me is opinionated about craft and open about aesthetics. Every proof mee
 
 ## Words
 
-- Their voice, their words. Remove anything that sounds generated: stacked adjectives, "elevate", "seamless", "unlock", "in today's world", rhetorical questions, three-part lists by reflex.
+- Their voice, their words. Every piece of copy passes the slop check in `voice.md` before they see it: no generated shapes ("this isn't X, it's Y", lists of three by reflex, rhetorical questions), no marketing words ("elevate", "seamless", "unlock"), no em dashes, sentence case, and it survives being read aloud as them.
 - Never invent clients, quotes, numbers, awards or credentials. Leave a marked gap and ask.
 - Every button says what happens: "Book a 20-minute call", not "Learn more".
 

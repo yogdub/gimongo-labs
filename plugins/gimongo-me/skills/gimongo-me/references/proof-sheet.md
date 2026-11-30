@@ -11,7 +11,7 @@ The proof sheet is one compact page that carries the whole session: where they a
 ## What it shows (keep it to one phone screen per section)
 
 1. **Where we are:** seven steps with the current one marked, and the one next thing to do.
-2. **Your vision:** the approved read-back, word for word, their shape in one sentence, and "Your words": the confirmed phrases and terms from the voice note.
+2. **Your vision:** the approved read-back, word for word, their shape in one sentence, "Your words": the confirmed phrases and terms from the voice note, and the latest copy scores.
 3. **Proofs:** each proof as a small card: number, plain name, one line on the idea, its colors and type as a swatch, what it came from, and a link to open it. The chosen proof is marked.
 4. **Proof log:** one line per proof, newest first.
 5. **Press:** the press check verdict, the kind of press, and the own press steps with links and a done mark, when they get there.
@@ -70,6 +70,10 @@ Copy this file as is, then fill in only the JSON inside `<script id="session">`.
   ul.press a { color: var(--mark); }
   button { font: 600 14px/1 system-ui, sans-serif; padding: 11px 14px; border-radius: 8px; border: 0; background: var(--mark); color: var(--ground); cursor: pointer; }
   details summary { cursor: pointer; font-weight: 600; }
+  table.scores { width: 100%; margin-top: 10px; border-collapse: collapse; font-size: 13px; }
+  table.scores th { text-align: left; font-weight: 500; color: var(--muted); padding: 4px 6px 4px 0; }
+  table.scores td { padding: 5px 6px 5px 0; border-top: 1px solid var(--line); }
+  table.scores td.low { color: var(--mark); font-weight: 700; }
 </style>
 </head>
 <body>
@@ -85,6 +89,7 @@ Copy this file as is, then fill in only the JSON inside `<script id="session">`.
   "vision": { "you": "", "for": "", "action": "", "line": "", "feels": "", "never": "" },
   "shape": "",
   "words": [],
+  "scores": [ { "section": "", "you": 0, "idea": 0, "finish": 0, "round": 1 } ],
   "proofs": [
     { "id": "A", "name": "", "idea": "", "from": "", "link": "", "swatch": ["#ffffff", "#000000", "#1c30d4"], "font": "Georgia, serif", "sample": "", "type": "" }
   ],
@@ -105,6 +110,8 @@ Copy this file as is, then fill in only the JSON inside `<script id="session">`.
   const v = S.vision || {};
   const rows = [['You', v.you], ['For', v.for], ['They should', v.action], ['Your line', v.line], ['Feels like', v.feels], ['Never', v.never]].filter(([, x]) => x);
   const proofs = (S.proofs || []).filter((p) => p.name);
+  const lastRound = Math.max(0, ...(S.scores || []).map((x) => x.round || 0));
+  const scores = (S.scores || []).filter((x) => x.section && (x.round || 0) === lastRound);
   const steps = (S.press?.steps || []).filter((s) => s.text);
   const resume = 'Gimongo me, resume.\n\n' + JSON.stringify(S, null, 2);
   document.getElementById('sheet').innerHTML = `
@@ -112,7 +119,7 @@ Copy this file as is, then fill in only the JSON inside `<script id="session">`.
     <section><h2>Where we are</h2>
       <ol class="steps">${STEPS.map((s, i) => `<li class="${i + 1 < S.step ? 'done' : i + 1 === S.step ? 'now' : ''}">${s}</li>`).join('')}</ol>
       ${S.next ? `<p class="next"><b>Next:</b> ${esc(S.next)}</p>` : ''}</section>
-    ${rows.length ? `<section><h2>Your vision</h2><dl class="vision">${rows.map(([k, x]) => `<dt>${k}</dt><dd>${esc(x)}</dd>`).join('')}</dl>${S.shape ? `<p class="muted">${esc(S.shape)}</p>` : ''}${(S.words || []).length ? `<p class="muted"><b>Your words:</b> ${S.words.map((w) => `“${esc(w)}”`).join(' · ')}</p>` : ''}</section>` : ''}
+    ${rows.length ? `<section><h2>Your vision</h2><dl class="vision">${rows.map(([k, x]) => `<dt>${k}</dt><dd>${esc(x)}</dd>`).join('')}</dl>${S.shape ? `<p class="muted">${esc(S.shape)}</p>` : ''}${(S.words || []).length ? `<p class="muted"><b>Your words:</b> ${S.words.map((w) => `“${esc(w)}”`).join(' · ')}</p>` : ''}${scores.length ? `<table class="scores"><thead><tr><th>Copy, round ${esc(scores[0].round)}</th><th>Sounds like me</th><th>Right idea</th><th>Finished</th></tr></thead><tbody>${scores.map((x) => `<tr><td>${esc(x.section)}</td>${['you','idea','finish'].map((k) => `<td class="${x[k] && x[k] <= 3 ? 'low' : ''}">${x[k] ? esc(x[k]) : '–'}</td>`).join('')}</tr>`).join('')}</tbody></table>` : ''}</section>` : ''}
     ${proofs.length ? `<section><h2>Proofs</h2><div class="proofs">${proofs.map((p) => `
       <article class="proof${p.id === S.chosen ? ' chosen' : ''}">
         <a class="mini" ${url(p.link) ? `href="${url(p.link)}" target="_blank" rel="noopener"` : ''} aria-label="Open proof ${esc(p.id)}" style="background:${hex(p.swatch?.[0], 'var(--card)')};color:${hex(p.swatch?.[1], 'var(--ink)')};font-family:${esc(font(p.font))}">${esc(p.sample || p.name)}<i style="background:${hex(p.swatch?.[2], 'var(--mark)')}"></i></a>
