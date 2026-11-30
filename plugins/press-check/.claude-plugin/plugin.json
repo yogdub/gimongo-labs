@@ -1,7 +1,7 @@
 {
   "name": "press-check",
   "displayName": "Press Check",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Before you publish, check whether visitors can still find the offer, follow the links, and take the next step. An editorial review, quality check and content alignment for any site, with a verdict and up to three fixes.",
   "author": {
     "name": "Gimongo LLC",

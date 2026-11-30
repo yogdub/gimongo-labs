@@ -8,16 +8,16 @@ Run since [last press date]: [2 to 5 intents, comma-separated]
 
 | Area | Rating | Evidence |
 | --- | --- | --- |
-| Vision | Strong | First screen states "Change, by design." and points to the fit call |
+| Vision | Strong | First screen states "Portraits that feel like you." and points to booking |
 | Navigation | OK | All 38 links resolve; "Services" nav label points to a section titled "Take your team further" |
 | Hierarchy | Strong | One expressive move per screen; sizes on the scale |
 | Content | Weak | "A few sentences is plenty" appears in the placeholder and the helper below it |
-| Offer | Strong | $4,000 and the $3,500 floor consistent across pages and share cards |
+| Offer | Strong | "Sessions from $1,200" consistent across pages and share cards |
 | Access & speed | Strong | Accessibility 100, first paint 1.0s on mobile |
 | Currency | Strong | Type-led, native transitions, no dated patterns or recent clichés |
 
 **Fix next**
-1. **Content:** the intensive form says "A few sentences is plenty" twice. Keep the helper line, cut it from the placeholder.
+1. **Content:** the booking form says "Tell me a little about you" twice. Keep the helper line, cut it from the placeholder.
 2. ...
 
 **Drift:** none. / **Reversal:** the run sets X back to Y, undoing the [date] decision. Intended?

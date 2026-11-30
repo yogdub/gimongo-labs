@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.8 (beta)
+
+- Press Check examples use a neutral sample business instead of real studio prices.
+
 ## 0.1.7 (beta)
 
 - Listing description: first working version in about 10 minutes, on your phone.
@@ -18,7 +22,7 @@
 
 ## 0.1.3 (beta)
 
-- Removed the design services offer from the skill and READMEs. A plain credit line now points to the project page on gimongo.com.
+- Removed promotional content from the skill and READMEs. A plain credit line now points to the project page on gimongo.com.
 
 ## 0.1.2 (beta)
 

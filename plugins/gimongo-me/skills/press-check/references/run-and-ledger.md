@@ -9,7 +9,7 @@ Where to find it:
 - **Git:** commits on the working branch since the live branch, for example `git log --oneline origin/main..HEAD` and `git diff --stat origin/main...HEAD`.
 - **Gimongo Me:** the proof log since the last press.
 
-Group the changes by intent ("tightened the hero", "repriced advisory", "new page transition"), not by file. Most runs have two to five intents.
+Group the changes by intent ("tightened the hero", "repriced sessions", "new page transition"), not by file. Most runs have two to five intents.
 
 ## The ledger
 
@@ -17,7 +17,7 @@ Every accepted change gets one entry. The ledger is how a press check knows what
 
 ```
 2026-11-24 · hero · intro leading 1.35 → 1.45 · "design-savvy, less dense" · decided
-2026-11-26 · pricing · floor "Engagements start at $3,500" · "round floor below $4,000 list" · decided
+2026-11-26 · pricing · "Sessions from $1,200" · "one starting price, no packages" · decided
 ```
 
 Format: date · area · what changed · why, in the owner's words if possible · status (decided, trial, reverted).
