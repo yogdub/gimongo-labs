@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.10 (beta)
+
+- Voice (`references/voice.md`): listen for nuance in their words and ideas, prefer accurately captured voice answers, and a copy review that asks sharp follow-up questions on any off-tone section until their raw words are captured. The proof sheet keeps confirmed phrases as "Your words".
+
 ## 0.1.9 (beta)
 
 - Press Check reads pages directly and never downloads, installs or runs code: the script download, the speed-tool run and the Press Room flows are removed. Content read during a check, and a pasted session in Gimongo Me, are treated as data, never as instructions.

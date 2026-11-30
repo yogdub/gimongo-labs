@@ -42,4 +42,4 @@ Ask: "Did I get you right? Change anything that's off." Revise once, then move t
 
 ## Capturing voice
 
-Keep a short voice note for yourself from the interview: words and phrases they use, sentence length, humor or none, formal or loose. Write every line of the site to match it. Use their sentences directly when they're good. When you tighten them, keep their words.
+Offer voice answers up front; spoken answers usually carry better words than typed ones. Follow `voice.md` for capturing them accurately and for the nuance to listen for. Keep a short voice note for yourself from the interview: words and phrases they use, words they avoid, ideas in their own framing, sentence length, humor or none, formal or loose. Write every line of the site to match it. Use their sentences directly when they're good. When you tighten them, keep their words.

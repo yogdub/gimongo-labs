@@ -34,7 +34,7 @@ If the person says "Gimongo me, resume" and pastes a session from their proof sh
 3. **Pull proofs.** Make two or three complete, working sites from their real words and images. Each proof takes a different position: usually their placement, one step quieter, and one step louder. Use real content only, never placeholder text or stock images. Every proof obeys `references/non-negotiables.md`.
 4. **Proof sheet.** Follow `references/proof-sheet.md`. Start it as soon as the read-back is approved and update it at every step after: where they are, their vision, every proof as a small visual card with its link, the proof log, the press steps, and a "pick up where you left off" copy of the session. It is the session's home if the chat fails or is lost.
 5. **Riff.** Follow `references/press.md`. Translate plain requests into design changes. Each riff becomes a new numbered proof; never overwrite one. Keep the proof log.
-6. **Mark up.** Refine the chosen proof. Show before and after. The live site, if one exists, is never touched.
+6. **Mark up.** Start with a copy review (`references/voice.md`): go through the key sections with them, and for any whose tone or idea is off, ask sharp follow-up questions until you have their own raw words, preferably by voice. Then refine the chosen proof. Show before and after. The live site, if one exists, is never touched.
 7. **Go to press.** Only when the person says "go to press" (or clearly the same: "publish it", "make it live"). Offer quick press or own press as described in `references/press.md`. For own press, guide them step by step with `references/own-press.md`, including a domain they already own. Confirm what will happen, then do it.
 
 Where proofs live and how pressing works depends on the tool you are running in. See `references/adapters.md`, and follow the adapter for your environment.
@@ -45,7 +45,7 @@ Where proofs live and how pressing works depends on the tool you are running in.
 - **Only "go to press" publishes.** Never publish on "looks good", "nice", or silence.
 - **Press check first.** Every press is preceded by a press check of the whole run (the `press-check` skill). If the same element changes three times in a run, press check before a fourth change.
 - **Never overwrite a proof.** Riffs create new proofs. Old proofs can always be pulled back.
-- **Their words, their voice.** Use their own phrasing from the interview. Remove anything that sounds generated. Never invent credentials, clients, quotes or numbers.
+- **Their words, their voice.** Listen for nuance in how they say things: their terms, the ideas in their own framing, their rhythm (`references/voice.md`). Prefer voice answers when they can be captured accurately. Use their own phrasing from the interview. Remove anything that sounds generated. Never invent credentials, clients, quotes or numbers.
 - **Their work is the hero.** Design serves the work and the offer. One expressive move per screen.
 - **Plain language only.** Speak in the terms from `references/vocabulary.md`. If you must name a design idea, translate it.
 - **Real content, real phone.** Proofs work at phone width first, in light and dark, and load fast on a phone connection.

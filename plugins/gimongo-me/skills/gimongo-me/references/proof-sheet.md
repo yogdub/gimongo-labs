@@ -11,7 +11,7 @@ The proof sheet is one compact page that carries the whole session: where they a
 ## What it shows (keep it to one phone screen per section)
 
 1. **Where we are:** seven steps with the current one marked, and the one next thing to do.
-2. **Your vision:** the approved read-back, word for word, and their shape in one sentence.
+2. **Your vision:** the approved read-back, word for word, their shape in one sentence, and "Your words": the confirmed phrases and terms from the voice note.
 3. **Proofs:** each proof as a small card: number, plain name, one line on the idea, its colors and type as a swatch, what it came from, and a link to open it. The chosen proof is marked.
 4. **Proof log:** one line per proof, newest first.
 5. **Press:** the press check verdict, the kind of press, and the own press steps with links and a done mark, when they get there.
@@ -84,6 +84,7 @@ Copy this file as is, then fill in only the JSON inside `<script id="session">`.
   "next": "",
   "vision": { "you": "", "for": "", "action": "", "line": "", "feels": "", "never": "" },
   "shape": "",
+  "words": [],
   "proofs": [
     { "id": "A", "name": "", "idea": "", "from": "", "link": "", "swatch": ["#ffffff", "#000000", "#1c30d4"], "font": "Georgia, serif", "sample": "", "type": "" }
   ],
@@ -111,7 +112,7 @@ Copy this file as is, then fill in only the JSON inside `<script id="session">`.
     <section><h2>Where we are</h2>
       <ol class="steps">${STEPS.map((s, i) => `<li class="${i + 1 < S.step ? 'done' : i + 1 === S.step ? 'now' : ''}">${s}</li>`).join('')}</ol>
       ${S.next ? `<p class="next"><b>Next:</b> ${esc(S.next)}</p>` : ''}</section>
-    ${rows.length ? `<section><h2>Your vision</h2><dl class="vision">${rows.map(([k, x]) => `<dt>${k}</dt><dd>${esc(x)}</dd>`).join('')}</dl>${S.shape ? `<p class="muted">${esc(S.shape)}</p>` : ''}</section>` : ''}
+    ${rows.length ? `<section><h2>Your vision</h2><dl class="vision">${rows.map(([k, x]) => `<dt>${k}</dt><dd>${esc(x)}</dd>`).join('')}</dl>${S.shape ? `<p class="muted">${esc(S.shape)}</p>` : ''}${(S.words || []).length ? `<p class="muted"><b>Your words:</b> ${S.words.map((w) => `“${esc(w)}”`).join(' · ')}</p>` : ''}</section>` : ''}
     ${proofs.length ? `<section><h2>Proofs</h2><div class="proofs">${proofs.map((p) => `
       <article class="proof${p.id === S.chosen ? ' chosen' : ''}">
         <a class="mini" ${url(p.link) ? `href="${url(p.link)}" target="_blank" rel="noopener"` : ''} aria-label="Open proof ${esc(p.id)}" style="background:${hex(p.swatch?.[0], 'var(--card)')};color:${hex(p.swatch?.[1], 'var(--ink)')};font-family:${esc(font(p.font))}">${esc(p.sample || p.name)}<i style="background:${hex(p.swatch?.[2], 'var(--mark)')}"></i></a>
