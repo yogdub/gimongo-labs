@@ -93,6 +93,7 @@ Copy this file as is, then fill in only the JSON inside `<script id="session">`.
   "proofs": [
     { "id": "A", "name": "", "idea": "", "from": "", "link": "", "swatch": ["#ffffff", "#000000", "#1c30d4"], "font": "Georgia, serif", "sample": "", "type": "" }
   ],
+  "round": 1,
   "chosen": "",
   "log": [],
   "check": "",
@@ -120,7 +121,7 @@ Copy this file as is, then fill in only the JSON inside `<script id="session">`.
       <ol class="steps">${STEPS.map((s, i) => `<li class="${i + 1 < S.step ? 'done' : i + 1 === S.step ? 'now' : ''}">${s}</li>`).join('')}</ol>
       ${S.next ? `<p class="next"><b>Next:</b> ${esc(S.next)}</p>` : ''}</section>
     ${rows.length ? `<section><h2>Your vision</h2><dl class="vision">${rows.map(([k, x]) => `<dt>${k}</dt><dd>${esc(x)}</dd>`).join('')}</dl>${S.shape ? `<p class="muted">${esc(S.shape)}</p>` : ''}${(S.words || []).length ? `<p class="muted"><b>Your words:</b> ${S.words.map((w) => `“${esc(w)}”`).join(' · ')}</p>` : ''}${scores.length ? `<table class="scores"><thead><tr><th>Copy, round ${esc(scores[0].round)}</th><th>Sounds like me</th><th>Right idea</th><th>Finished</th></tr></thead><tbody>${scores.map((x) => `<tr><td>${esc(x.section)}</td>${['you','idea','finish'].map((k) => `<td class="${x[k] && x[k] <= 3 ? 'low' : ''}">${x[k] ? esc(x[k]) : '–'}</td>`).join('')}</tr>`).join('')}</tbody></table>` : ''}</section>` : ''}
-    ${proofs.length ? `<section><h2>Proofs</h2><div class="proofs">${proofs.map((p) => `
+    ${proofs.length ? `<section><h2>Proofs${S.round > 1 ? ` · round ${esc(S.round)}` : ''}</h2><div class="proofs">${proofs.map((p) => `
       <article class="proof${p.id === S.chosen ? ' chosen' : ''}">
         <a class="mini" ${url(p.link) ? `href="${url(p.link)}" target="_blank" rel="noopener"` : ''} aria-label="Open proof ${esc(p.id)}" style="background:${hex(p.swatch?.[0], 'var(--card)')};color:${hex(p.swatch?.[1], 'var(--ink)')};font-family:${esc(font(p.font))}">${esc(p.sample || p.name)}<i style="background:${hex(p.swatch?.[2], 'var(--mark)')}"></i></a>
         <b>${esc(p.id)} · ${esc(p.name)}${p.id === S.chosen ? ' (chosen)' : ''}</b>

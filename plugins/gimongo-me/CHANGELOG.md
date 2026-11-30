@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.13 (beta)
+
+- Optional feedback rounds after the first proofs: keep, change and missing for every proof, plus new material, ideally by voice. Each round makes new proofs and updates the read-back if the vision moved. Repeat until they pick one. The proof sheet shows the round.
+
 ## 0.1.12 (beta)
 
 - Interview question 8, the value question: "In your own words, what do people get from you that they can't get anywhere else?" It joins the read-back and the proof sheet as "Your value".

@@ -20,6 +20,19 @@ Proof 4 · from 2 · "Statement first, with A's type" · bigger statement, Fraun
 
 Format: number · parent · name · what changed. Use it to pull any earlier proof back on request ("go back to 2").
 
+## Feedback rounds (optional, repeat as often as they like)
+
+After they've seen the first proofs, offer a round before riffing on details: "Want to give me a round of feedback on all of them? Or pick one and we'll start refining." If they pick one, skip to riffs.
+
+A round collects reactions and new input in one go, ideally by voice:
+
+- **For each proof:** what to keep, what to change, what feels wrong. One sentence each is plenty.
+- **What's missing:** work, a story, a client, a detail of their process the proofs didn't show.
+- **New material:** more photos, a link, a quote they've been given, a better word for something.
+- **Has the vision moved?** If what they say changes who it's for, the one action or how it should feel, update the read-back first and have them approve it again.
+
+Then say back what you heard in three or four lines, make the next round of proofs from it (usually two: the strongest direction pushed further, and one combining what they liked across proofs), and update the proof sheet with the round number. Ask again after each round. Stop when they choose a proof, or after a round where nothing new comes up; then move to riffs and mark up.
+
 ## Riffs
 
 People ask for changes in plain words. Translate the request, make a new proof, and say what you changed in one line.
