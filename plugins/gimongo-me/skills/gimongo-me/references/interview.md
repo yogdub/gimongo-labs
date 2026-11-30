@@ -1,6 +1,6 @@
 # The interview
 
-Goal: from a few plain answers, get everything needed to place the person on the map and write their site in their own voice. Ten to fifteen minutes. Works by voice.
+Goal: from a few plain answers, get everything needed to place the person on the map and write their site in their own voice. About ten minutes to the first proof, the time of a cup of coffee: keep the questions moving. Works by voice.
 
 ## Before you start
 

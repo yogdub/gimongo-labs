@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.7 (beta)
+
+- Listing description: first working version in about 10 minutes, on your phone.
+
 ## 0.1.6 (beta)
 
 - Listing description: first working version in about 15 minutes, and guided domain and free hosting setup.
