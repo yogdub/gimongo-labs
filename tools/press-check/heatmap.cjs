@@ -296,11 +296,12 @@ header{padding:20px 16px 8px;max-width:1500px;margin:auto}.src{font-size:.85rem;
 .pin{position:absolute;width:24px;height:24px;margin:-12px 0 0 -12px;border-radius:50%;background:var(--hot);color:#fff;font:600 12px/24px system-ui;text-align:center;text-decoration:none;box-shadow:0 0 0 2px #fff}.pin.w1{background:var(--warm)}
 .side{position:sticky;top:12px;flex:1;min-width:260px;max-height:calc(100vh - 24px);overflow:auto}.side h2{font:600 .8rem/1.4 system-ui;letter-spacing:.02em;color:var(--muted);margin:18px 0 4px}.reading{padding:12px 14px;border-radius:10px;background:color-mix(in srgb,var(--cool) 14%,transparent)}.reading b{display:block;font:500 1.25rem/1.2 Georgia,serif}.reading span{font-size:.85rem;color:var(--muted)}.reading p{margin:6px 0 0;font-size:.92rem}.notes{margin:0;padding:0 0 0 1.6em}.notes.sigs li::marker{color:var(--cool-ink)}.pin.sig{background:var(--cool);color:#0d1132;border-radius:6px}
 .tip{position:fixed;z-index:10;max-width:240px;padding:8px 10px;border-radius:10px;background:var(--ground);color:var(--ink);font-size:.82rem;line-height:1.4;box-shadow:0 0 0 1px var(--rule),0 8px 24px rgba(13,17,50,.22);pointer-events:none;border-left:3px solid var(--hot)}.tip.c{border-left-color:var(--cool)}.tip b{display:block;font-size:.85rem}.tip p{margin:3px 0 0;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}.tip i[hidden]{display:none}.tip i{display:block;margin-top:5px;font-style:normal;font-size:.72rem;color:var(--muted)}.tip q{margin-top:4px;color:var(--muted);font-size:.76rem;overflow:hidden;display:-webkit-box;-webkit-line-clamp:1;-webkit-box-orient:vertical}.tip q:empty{display:none}
-.pin:hover,.pin:focus-visible{transform:scale(1.15);outline:none;box-shadow:0 0 0 2px #fff,0 0 0 4px var(--ink)}.pin{transition:transform .12s}.notes li{padding:10px 0;border-top:1px solid var(--rule)}.notes li::marker{color:var(--hot);font-weight:600}.notes .w1::marker{color:var(--warm)}.notes p{margin:2px 0}.notes q{display:block;color:var(--muted);font-size:.9rem}.k{font-size:.75rem;color:var(--muted)}.notes li:target{background:color-mix(in srgb,var(--amber) 14%,transparent)}
+.pin:focus-visible{transform:scale(1.15);outline:none;box-shadow:0 0 0 2px #fff,0 0 0 4px var(--ink)}.pin{transition:transform .12s}.notes li{padding:10px 0;border-top:1px solid var(--rule)}.notes li::marker{color:var(--hot);font-weight:600}.notes .w1::marker{color:var(--warm)}.notes p{margin:2px 0}.notes q{display:block;color:var(--muted);font-size:.9rem}.k{font-size:.75rem;color:var(--muted)}.notes li:target{background:color-mix(in srgb,var(--amber) 14%,transparent)}
 .acts{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
+.pin,.ib{-webkit-touch-callout:none;-webkit-user-select:none;user-select:none;touch-action:manipulation}
 .ib{display:inline-grid;place-items:center;width:34px;height:34px;padding:0;border-radius:9px;border:1px solid var(--rule);background:none;color:inherit;cursor:pointer;transition:border-color .12s,background .12s}
-.ib:hover{border-color:var(--ink)}.ib:focus-visible{outline:2px solid var(--cool);outline-offset:2px}
-.ib[data-a=kept]:hover{color:#1d7a46;border-color:#1d7a46}.ib[data-a=rejected]:hover,.ib[data-a=notmine]:hover{color:var(--hot);border-color:var(--hot)}
+.ib:focus-visible{outline:2px solid var(--cool);outline-offset:2px}
+@media (hover:hover) and (pointer:fine){.ib:hover{border-color:var(--ink)}.ib[data-a=kept]:hover{color:#1d7a46;border-color:#1d7a46}.ib[data-a=rejected]:hover,.ib[data-a=notmine]:hover{color:var(--hot);border-color:var(--hot)}.pin:hover{transform:scale(1.15);box-shadow:0 0 0 2px #fff,0 0 0 4px var(--ink)}}
 @media (pointer:coarse){.ib{width:44px;height:44px}}
 .heat-t,.tabs button,#dec-btn{display:inline-flex;align-items:center;gap:7px}.si{flex:none}
 .side h2{display:flex;align-items:center;gap:6px}.side h2 .si{color:var(--ink)}.side h2:first-of-type .si{color:var(--cool-ink)}.side h2:last-of-type .si{color:var(--hot)}
@@ -357,14 +358,27 @@ render();
 
 // Hover or focus a pin: a compact card beside it, flipped to stay on screen.
 const tip=document.getElementById('tip');
-const show=(a)=>{tip.querySelector('b').textContent=a.dataset.t;tip.querySelector('p').textContent=a.dataset.n;tip.querySelector('q').textContent=a.dataset.q;tip.classList.toggle('c',a.classList.contains('sig'));tip.querySelector('i').hidden=!a.classList.contains('pin');tip.hidden=false;
-  const r=a.getBoundingClientRect(),t=tip.getBoundingClientRect();let x=r.right+10,y=r.top-6;if(x+t.width>innerWidth-8)x=r.left-t.width-10;if(x<8)x=8;if(y+t.height>innerHeight-8)y=innerHeight-t.height-8;tip.style.left=x+'px';tip.style.top=Math.max(8,y)+'px';};
+const show=(a,touch)=>{tip.querySelector('b').textContent=a.dataset.t;tip.querySelector('p').textContent=a.dataset.n;tip.querySelector('q').textContent=a.dataset.q;tip.classList.toggle('c',a.classList.contains('sig'));tip.querySelector('i').hidden=!a.classList.contains('pin');tip.hidden=false;
+  const r=a.getBoundingClientRect(),t=tip.getBoundingClientRect();let x=r.right+10,y=r.top-6;
+  // Under a thumb the card goes above the finger, centred and kept on screen.
+  if(touch){x=Math.min(Math.max(8,r.left+r.width/2-t.width/2),innerWidth-t.width-8);y=r.top-t.height-12;if(y<8)y=r.bottom+12;tip.style.left=x+'px';tip.style.top=y+'px';return;}if(x+t.width>innerWidth-8)x=r.left-t.width-10;if(x<8)x=8;if(y+t.height>innerHeight-8)y=innerHeight-t.height-8;tip.style.left=x+'px';tip.style.top=Math.max(8,y)+'px';};
 const hide=()=>{tip.hidden=true};
-document.querySelectorAll('.pin').forEach(a=>{a.addEventListener('pointerenter',()=>show(a));a.addEventListener('pointerleave',hide);a.addEventListener('focus',()=>show(a));a.addEventListener('blur',hide);});
-const ibOf=(e)=>e.target.closest&&e.target.closest('.ib');
-document.addEventListener('pointerover',e=>{const b=ibOf(e);if(b)show(b)});document.addEventListener('pointerout',e=>{const b=ibOf(e);if(b&&!b.contains(e.relatedTarget))hide()});
-document.addEventListener('focusin',e=>{const b=ibOf(e);if(b)show(b)});document.addEventListener('focusout',e=>{if(ibOf(e))hide()});
-document.addEventListener('click',e=>{if(ibOf(e))hide()},true);
+// Cards open on hover (mouse, pen), on keyboard focus, and on long-press (touch). A tap stays a tap.
+const markOf=(e)=>e.target.closest&&e.target.closest('.pin,.ib');
+document.addEventListener('pointerover',e=>{const m=markOf(e);if(m&&e.pointerType!=='touch')show(m)});
+document.addEventListener('pointerout',e=>{const m=markOf(e);if(m&&e.pointerType!=='touch'&&!m.contains(e.relatedTarget))hide()});
+document.addEventListener('focusin',e=>{const m=markOf(e);if(m&&m.matches(':focus-visible'))show(m)});
+document.addEventListener('focusout',e=>{if(markOf(e))hide()});
+let press=null,linger=0,swallow=false;
+const endPress=()=>{if(!press)return;clearTimeout(press.t);if(press.shown){clearTimeout(linger);linger=setTimeout(hide,1500)}press=null;};
+document.addEventListener('pointerdown',e=>{if(e.pointerType!=='touch')return;const m=markOf(e);if(!m)return;swallow=false;
+  press={m,x:e.clientX,y:e.clientY,shown:false,t:setTimeout(()=>{if(!press)return;press.shown=true;swallow=true;clearTimeout(linger);show(m,true);if(navigator.vibrate)try{navigator.vibrate(8)}catch(_){}},450)};});
+document.addEventListener('pointermove',e=>{if(press&&Math.hypot(e.clientX-press.x,e.clientY-press.y)>10){clearTimeout(press.t);press=null}},{passive:true});
+document.addEventListener('pointerup',endPress);document.addEventListener('pointercancel',endPress);
+// A long-press shows the card; it must not also press the button or follow the pin.
+document.addEventListener('click',e=>{const m=markOf(e);if(!m)return;if(swallow){swallow=false;e.preventDefault();e.stopImmediatePropagation();return}if(m.classList.contains('ib'))hide()},true);
+document.addEventListener('contextmenu',e=>{if(markOf(e))e.preventDefault()});
+document.addEventListener('pointerdown',e=>{if(e.pointerType==='touch'&&!markOf(e))hide()});
 addEventListener('scroll',hide,{passive:true});tabs.forEach(t=>t.addEventListener('click',fit));addEventListener('keydown',e=>{if(e.key==='h'||e.key==='H')flip()});
 </script></html>`;
 }

@@ -13,7 +13,7 @@ node heatmap.cjs https://preview.example.com out/ --phone
 
 It writes, per width, a PNG of the page with warm heat, numbered marks and cyan signature rings; one `review.html`; and `findings.json`. Share `review.html` as the visual part of the report: publish it as a Claude artifact where you can, or attach it.
 
-The review page: hover or focus any mark for a compact note. Each heat spot can be kept on purpose ("Keep it") or dismissed as a wrong call ("Not a tell"); each signature move can be dismissed ("Not mine"). The map and the reading rescore as you go, everything can be undone, and "Decisions" exports the calls as JSON. Run again with `--decisions decisions.json` and those spots stay out of the score. Log every "Keep it" in the ledger with its reason.
+The review page: hover, focus or long-press (on touch) any mark or button for a compact note; a long-press never triggers the action. Each heat spot can be kept on purpose ("Keep it") or dismissed as a wrong call ("Not a tell"); each signature move can be dismissed ("Not mine"). The map and the reading rescore as you go, everything can be undone, and "Decisions" exports the calls as JSON. Run again with `--decisions decisions.json` and those spots stay out of the score. Log every "Keep it" in the ledger with its reason.
 
 Two scores, read together:
 
