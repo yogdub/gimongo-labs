@@ -1,0 +1,48 @@
+<!doctype html>
+<!-- Test fixture for heatmap.cjs: a tidy, competent page with no generated tells and no character of its own. Written for this test. Not a real business. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Harbor Accounting</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Inter, system-ui, sans-serif; color: #1f2937; background: #fff; line-height: 1.6; }
+  header { display: flex; justify-content: space-between; align-items: center; padding: 20px 6vw; border-bottom: 1px solid #e5e7eb; }
+  header a { color: #374151; text-decoration: none; margin-left: 20px; font-size: 15px; }
+  .logo { font-weight: 700; margin-left: 0; color: #111827; }
+  .hero { padding: 64px 6vw 48px; max-width: 760px; }
+  h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.15; margin: 0 0 16px; color: #111827; }
+  .hero p { font-size: 18px; color: #4b5563; margin: 0 0 24px; }
+  .btn { display: inline-block; background: #2563eb; color: #fff; padding: 12px 20px; border-radius: 8px; text-decoration: none; font-weight: 600; }
+  section { padding: 40px 6vw; max-width: 900px; }
+  h2 { font-size: 26px; margin: 0 0 12px; color: #111827; }
+  .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px; }
+  .services div { border-top: 1px solid #e5e7eb; padding-top: 16px; }
+  .services h3 { margin: 0 0 6px; font-size: 17px; }
+  .services p { margin: 0; color: #4b5563; }
+  footer { padding: 32px 6vw; color: #6b7280; font-size: 14px; border-top: 1px solid #e5e7eb; }
+</style>
+</head>
+<body>
+  <header><a class="logo" href="/">Harbor Accounting</a><nav><a href="#services">Services</a><a href="#about">About</a><a href="#contact">Contact</a></nav></header>
+  <div class="hero">
+    <h1>Bookkeeping and tax returns for small businesses in Portland</h1>
+    <p>We keep your books current every month and file your business and personal returns, so you always know where you stand.</p>
+    <a class="btn" href="#contact">Book a 20-minute call</a>
+  </div>
+  <section id="services">
+    <h2>Services</h2>
+    <div class="services">
+      <div><h3>Monthly bookkeeping</h3><p>Reconciled accounts and a one-page report by the 10th of each month.</p></div>
+      <div><h3>Tax returns</h3><p>Business and personal returns, with quarterly estimates so April has no surprises.</p></div>
+      <div><h3>Payroll</h3><p>Pay runs, filings and year-end forms for teams of up to 25.</p></div>
+    </div>
+  </section>
+  <section id="about">
+    <h2>About</h2>
+    <p>Two accountants, 15 years each, working with cafés, studios and trades across the city. Fixed monthly fees, agreed up front.</p>
+  </section>
+  <footer id="contact">Harbor Accounting · 555-0142 · Portland, Oregon</footer>
+</body>
+</html>

@@ -4,7 +4,7 @@ Optional scripts for the Press Check skill. Node and Playwright; all of them onl
 
 | Script | What it does |
 | --- | --- |
-| `heatmap.cjs` | Paints warm red where a page reads as generated, at phone and desktop widths. Writes PNGs, a shareable `review.html` with numbered notes, and `findings.json`. |
+| `heatmap.cjs` | Paints warm red where a page reads as generated and rings its signature moves in cyan, at phone and desktop widths. Writes PNGs, a shareable `review.html` (hover notes, keep or dismiss each call, export decisions), and `findings.json`. Pass `--decisions decisions.json` to carry earlier calls forward. |
 | `snapshot.cjs` | Crawls a site and records pages, navigation, links, calls to action and text, and flags broken links, repeats and dated patterns. |
 | `diff.cjs` | Compares two snapshots: what a run changed. |
 
@@ -14,6 +14,6 @@ node snapshot.cjs https://example.com live.json
 node diff.cjs live.json preview.json
 ```
 
-`fixtures/generated-landing.html` is a deliberately typical generated landing page, written to test the heat map. It is not a real product. It scores heat 55; a carefully made page usually scores under 6.
+Two fixtures, both written for testing and neither a real business: `fixtures/generated-landing.html` reads as generated (heat 55, signature 0); `fixtures/clean-generic.html` reads as clean but generic (heat 1, signature 0). A carefully made page scores low heat and signature 3 or more.
 
 MIT licensed. See `LICENSE`.

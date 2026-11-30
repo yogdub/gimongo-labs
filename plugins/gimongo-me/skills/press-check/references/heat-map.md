@@ -1,4 +1,4 @@
-# The heat map: where it reads as generated
+# The heat map: generated, or yours?
 
 AI made sites fast to ship, and it made them look alike. The heat map shows where a page falls back on generated defaults, so the owner can see it at a glance instead of reading a list. Warm red pools over the problem; clean areas stay clear.
 
@@ -11,9 +11,19 @@ node heatmap.cjs https://example.com out/            # phone and desktop
 node heatmap.cjs https://preview.example.com out/ --phone
 ```
 
-It writes, per width, a PNG of the page with heat and numbered marks, one `review.html` that layers the heat over the page with clickable notes (press H to hide the heat), and `findings.json`. Share `review.html` as the visual part of the report: publish it as a Claude artifact where you can, or attach it.
+It writes, per width, a PNG of the page with warm heat, numbered marks and cyan signature rings; one `review.html`; and `findings.json`. Share `review.html` as the visual part of the report: publish it as a Claude artifact where you can, or attach it.
 
-The score is the sum of the spots' weights: under 6 reads as made, 6 to 13 has some generated tells, 14 or more reads as generated. Quote the number and the spots, not just the label.
+The review page: hover or focus any mark for a compact note. Each heat spot can be kept on purpose ("Keep it") or dismissed as a wrong call ("Not a tell"); each signature move can be dismissed ("Not mine"). The map and the reading rescore as you go, everything can be undone, and "Decisions" exports the calls as JSON. Run again with `--decisions decisions.json` and those spots stay out of the score. Log every "Keep it" in the ledger with its reason.
+
+Two scores, read together:
+
+| | Signature under 3 | Signature 3 or more |
+| --- | --- | --- |
+| Heat 14 or more | Reads as generated | Distinctive, with generated habits |
+| Heat 6 to 13 | Generated tells, no clear signature | Has a voice, some generated tells |
+| Heat under 6 | Clean but generic (or "signature faint" at 1 to 2) | Reads as made |
+
+Quote both numbers, the reading, and the spots, not just the label. "Clean but generic" is a real finding, not a pass: say so.
 
 ## What turns warm
 
@@ -40,9 +50,22 @@ Weights: 1 is a light tell, 2 a clear one, 3 a strong one. Several tells on one 
 - Constant pulsing decoration (1); long centered paragraphs (1)
 - Headline in Inter or the bare system stack (1)
 
+## What rings cyan: signature
+
+Heat finds borrowed defaults. Signature finds the opposite: deliberate moves only this site makes. The script proposes candidates; a person confirms them.
+
+- A chosen display face, outside the usual defaults (2)
+- A second voice in the headline: a deliberate pairing inside one line (2)
+- Its own emphasis mark: a drawn underline, dots or rule used the same way each time (2)
+- A drawn visual layer: a large canvas or SVG made for this site, not stock or a gradient (2)
+- A drawn wordmark (1)
+- A colour of its own on the main action, away from framework defaults (1)
+
+A move counts only if it's on purpose and on the main path. A drawn layer that's pure decoration is not a signature; ask what it means.
+
 ## Without the script
 
-Read the page and name the same tells in words, with where they are: "Hero headline: gradient text over a violet glow. Feature section: three emoji icon cards in circles." Group by place, most visible first. Describe them as warm spots so the report keeps one language.
+Read the page and name the same tells in words, with where they are: "Hero headline: gradient text over a violet glow. Feature section: three emoji icon cards in circles." Group by place, most visible first. Describe them as warm spots, and the signature moves as cyan rings, so the report keeps one language. Give the reading from the table above.
 
 ## Judging the heat
 
@@ -51,4 +74,4 @@ The heat map is a starting point for taste, not a substitute for it.
 - **Respect decisions.** A warm spot the owner chose on purpose stays. Log it once in the ledger ("kept: uppercase section labels echo the navigation") and don't raise it again.
 - **Heat on the main path matters most.** A warm hero or primary button outweighs a warm footer.
 - **Fix the cause, not the spot.** Three warm feature cards usually mean the section has no real example. Suggest the example, not a new card style.
-- **Cool is not the goal.** A page can be clean of tells and still have no character. Heat finds borrowed defaults; it doesn't find a voice.
+- **Cool is not the goal.** A page can be clean of tells and still have no character. When the reading is "Clean but generic", the most useful fix is one signature move on the main path, named specifically.

@@ -16,7 +16,7 @@ Run since [last press date]: [2 to 5 intents, comma-separated]
 | Access & speed | Strong | Accessibility 100, first paint 1.0s on mobile |
 | Currency | Strong | Type-led, native transitions, no dated patterns or recent clichés |
 
-**Heat:** 4, reads as made. One light spot: uppercase section labels (kept, logged). [review page link]
+**Heat and signature:** Reads as made. Heat 4, signature 9. Warm: uppercase section labels (kept, logged). Cyan: drawn camo layer, two-voice headline, dotted mark. [review page link]
 
 **Fix next**
 1. **Content:** the intensive form says "A few sentences is plenty" twice. Keep the helper line, cut it from the placeholder.
