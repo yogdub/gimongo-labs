@@ -17,3 +17,5 @@ node diff.cjs live.json preview.json
 Two fixtures, both written for testing and neither a real business: `fixtures/generated-landing.html` reads as generated (heat 55, signature 0); `fixtures/clean-generic.html` reads as clean but generic (heat 1, signature 0). A carefully made page scores low heat and signature 3 or more.
 
 MIT licensed. See `LICENSE`.
+
+Icons in the review page are from the [Solar Icon Set](https://github.com/480-Design/Solar-Icon-Set) by 480 Design, under CC BY 4.0.
