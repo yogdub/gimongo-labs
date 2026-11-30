@@ -4,7 +4,7 @@
 
 Two Claude skills by Gimongo LLC for creatives and consultants who want a site they own instead of a platform profile.
 
-- **Gimongo Me** is a studio session. Say "Gimongo me a site", answer seven plain questions, and get two or three working versions of your site to choose from. Riff on them in plain words. Nothing goes live until you say "go to press".
+- **Gimongo Me** is a studio session. Say "Gimongo me a site", answer eight plain questions, and get two or three working versions of your site to choose from. Riff on them in plain words. Nothing goes live until you say "go to press".
 - **Press Check** inspects a site before it goes live: vision, navigation, hierarchy, content and voice, offer clarity, accessibility and speed, and whether it looks tastefully modern. It catches drift from piecemeal edits and returns Ready, Ready with notes, or Hold. Gimongo Me runs it before every press, and it works on any site.
 
 ## Install
@@ -26,12 +26,13 @@ Open this repository in the agent; its root `AGENTS.md` points to the skill. Liv
 
 ## How it works
 
-1. **Interview:** seven questions, by voice or text, plus your photos.
+1. **Interview:** eight questions, by voice or text, plus your photos.
 2. **Your shape:** Practitioner, Studio or Practice, placed by what proves you and how loud your voice is.
 3. **Proofs:** two or three complete, working sites, each on its own link.
 4. **Proof sheet:** every proof side by side, ready to share with friends.
 5. **Riff and mark up:** "make it louder", "bigger photos", "B with A's type". Each change is a new proof.
-6. **Press check, then go to press:** a published link in seconds, or your own domain in about 20 minutes.
+6. **Sounds like you:** you rate the key lines 1 to 5 on sounds like me, right idea and feels finished. Anything that's off gets a few sharp questions, ideally answered by voice, until it's in your own words. Every line is checked for the stiff, generic phrasing that makes a site sound machine-written.
+7. **Press check, then go to press:** a published link in seconds, or your own domain in about 20 minutes.
 
 ## Data and services
 

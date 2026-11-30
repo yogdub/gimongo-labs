@@ -2,18 +2,19 @@
 
 *Your site, proofed on your phone and launched as your own.*
 
-A studio session in a skill. Say "Gimongo me a site", answer seven plain questions, and get two or three working versions of your site to choose from. Riff on them in plain words. Nothing goes live until you say "go to press".
+A studio session in a skill. Say "Gimongo me a site", answer eight plain questions, and get two or three working versions of your site to choose from. Riff on them in plain words. Nothing goes live until you say "go to press".
 
 Made for busy creatives and consultants who want a site they own instead of a platform profile. Built on the method behind [Gimongo](https://gimongo.com).
 
 ## How it works
 
-1. **Interview:** seven questions, by voice or text, plus your photos.
+1. **Interview:** eight questions, by voice or text, plus your photos. The last one asks, in your own words, what people get from you that they can't get anywhere else.
 2. **Your shape:** Practitioner, Studio or Practice, placed by what proves you and how loud your voice is.
 3. **Proofs:** two or three complete, working sites, each on its own link.
 4. **Proof sheet:** every proof side by side, ready to share with friends.
 5. **Riff and mark up:** "make it louder", "bigger photos", "B with A's type". Each change is a new proof; nothing is lost.
-6. **Go to press:** a published link in seconds, or your own domain in about 20 minutes.
+6. **Sounds like you:** you rate the key lines 1 to 5 on sounds like me, right idea and feels finished. Anything that's off gets a few sharp questions, ideally answered by voice, until it's in your own words. Every line is checked for the stiff, generic phrasing that makes a site sound machine-written.
+7. **Go to press:** a published link in seconds, or your own domain in about 20 minutes.
 
 ## Use it
 

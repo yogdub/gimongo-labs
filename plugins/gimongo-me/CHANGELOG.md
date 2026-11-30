@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.12 (beta)
+
+- Interview question 8, the value question: "In your own words, what do people get from you that they can't get anywhere else?" It joins the read-back and the proof sheet as "Your value".
+
 ## 0.1.11 (beta)
 
 - Copy quality: a slop check for machine-writing shapes, words and punctuation; plain, considered and bold options for key lines; evidence over decoration; and 1 to 5 scores on sounds like me, right idea and feels finished, with anything at 3 or below dug into and every key section at 4 or 5 before copy is ready. Scores show on the proof sheet.

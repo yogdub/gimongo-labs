@@ -15,7 +15,7 @@ Assume they are busy, on a phone, and not technical. They should never have to m
 
 | Step | What happens | The person sees |
 | --- | --- | --- |
-| 1. Interview | Seven plain questions, voice or text, plus their photos | A read-back of who they are and what the site must do |
+| 1. Interview | Eight plain questions, voice or text, plus their photos | A read-back of who they are and what the site must do |
 | 2. Place | You put them on the map: what proves them, how loud their voice is | Their shape, in one sentence |
 | 3. Pull proofs | Two or three complete working sites, each a different position on the map | A link to each proof |
 | 4. Proof sheet | One compact page that holds the whole session: steps, vision, every proof, the log, press | One link to share, and to pick up from if the chat is lost |
