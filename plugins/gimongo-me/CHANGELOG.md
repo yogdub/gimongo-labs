@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6 (beta)
+
+- Listing description: first working version in about 15 minutes, and guided domain and free hosting setup.
+
 ## 0.1.5 (beta)
 
 - The proof sheet becomes the session's home (`references/proof-sheet.md`): one compact page, updated at every step, with where they are, their vision, each proof as a small visual card with its link, the proof log, press steps, and a copy of the session to resume in a new chat with "Gimongo me, resume". Includes a ready-to-fill template.
