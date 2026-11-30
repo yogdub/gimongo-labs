@@ -12,6 +12,12 @@
       "name": "gimongo-me",
       "source": "./plugins/gimongo-me",
       "description": "Gimongo Me and Press Check: proof a site on your phone, check it, and launch it as your own.",
+      "version": "0.1.2"
+    },
+    {
+      "name": "press-check",
+      "source": "./plugins/press-check",
+      "description": "Press Check: an editorial review, quality check and content alignment for any site before you publish.",
       "version": "0.1.0"
     }
   ]

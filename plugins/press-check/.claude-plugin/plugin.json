@@ -1,0 +1,25 @@
+{
+  "name": "press-check",
+  "displayName": "Press Check",
+  "version": "0.1.0",
+  "description": "Before you publish, check whether visitors can still find the offer, follow the links, and take the next step. An editorial review, quality check and content alignment for any site, with a verdict and up to three fixes.",
+  "author": {
+    "name": "Gimongo LLC",
+    "url": "https://gimongo.com"
+  },
+  "homepage": "https://gimongo.com/labs/press-check/",
+  "repository": "https://github.com/yogdub/gimongo-labs",
+  "documentationUrl": "https://github.com/yogdub/gimongo-labs/tree/main/plugins/press-check#readme",
+  "supportUrl": "https://github.com/yogdub/gimongo-labs/issues",
+  "privacyPolicyUrl": "https://gimongo.com/labs/privacy/",
+  "termsOfServiceUrl": "https://github.com/yogdub/gimongo-labs/blob/main/LICENSE.md",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "website",
+    "review",
+    "editing",
+    "quality",
+    "accessibility",
+    "publishing"
+  ]
+}
