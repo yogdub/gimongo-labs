@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.4 (beta)
+
+- Own press walkthrough (`references/own-press.md`): a free Cloudflare account, uploading the site to Pages with no GitHub, and either a new domain from Cloudflare or bringing one from GoDaddy, Squarespace or elsewhere, with email and DNSSEC checks. GitHub and Claude Code are offered afterwards for easier updates.
+
 ## 0.1.3 (beta)
 
 - Removed the design services offer from the skill and READMEs. A plain credit line now points to the project page on gimongo.com.

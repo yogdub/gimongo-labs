@@ -50,7 +50,7 @@ Before publishing, run a press check on the chosen proof (the `press-check` skil
 **Two kinds of press. Offer both, recommend one.**
 
 - **Quick press:** the chosen proof becomes a published link, live in seconds, no accounts needed. Good for a portfolio they share by link, or to go live today and move to their own domain later.
-- **Own press:** the site moves to free hosting on their own domain. Takes about 20 minutes once, including connecting the domain. Good for anyone who wants the site to be theirs long term.
+- **Own press:** the site moves to free hosting on their own domain. Takes about 20 minutes once, including connecting the domain. Good for anyone who wants the site to be theirs long term. Walk them through it step by step with `own-press.md`, whether they need a new domain or are bringing one from GoDaddy, Squarespace or elsewhere.
 
 How each works depends on the tool you're running in: see `adapters.md`.
 

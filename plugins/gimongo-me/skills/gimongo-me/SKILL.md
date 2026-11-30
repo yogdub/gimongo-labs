@@ -33,7 +33,7 @@ Details for each step live in `references/`. Read the file for a step before run
 4. **Proof sheet.** One page showing every proof side by side, each with a name in plain words ("Quiet gallery", "Statement first") and one line on its idea.
 5. **Riff.** Follow `references/press.md`. Translate plain requests into design changes. Each riff becomes a new numbered proof; never overwrite one. Keep the proof log.
 6. **Mark up.** Refine the chosen proof. Show before and after. The live site, if one exists, is never touched.
-7. **Go to press.** Only when the person says "go to press" (or clearly the same: "publish it", "make it live"). Offer quick press or own press as described in `references/press.md`. Confirm what will happen, then do it.
+7. **Go to press.** Only when the person says "go to press" (or clearly the same: "publish it", "make it live"). Offer quick press or own press as described in `references/press.md`. For own press, guide them step by step with `references/own-press.md`, including a domain they already own. Confirm what will happen, then do it.
 
 Where proofs live and how pressing works depends on the tool you are running in. See `references/adapters.md`, and follow the adapter for your environment.
 

@@ -8,7 +8,7 @@ The method is the same everywhere. Only the place proofs live, and how pressing 
 - **Proof sheet:** one artifact page linking every proof, with names and one line each.
 - **Riffs:** each riff publishes a new artifact; earlier proofs keep their links.
 - **Quick press:** the chosen proof's artifact link is the live site. Remind them it's private until they share it from the page's Share menu.
-- **Own press:** package the final files, the content and the press notes, then give the person a ready-to-paste message for Claude Code (cloud), which creates the repository, deploys to free hosting and walks them through connecting their domain.
+- **Own press:** package the chosen proof as one zip with the press notes, then walk them through `own-press.md`: a free Cloudflare account, uploading the zip to Pages, and a new or existing domain. No GitHub needed. Offer GitHub and Claude Code once, afterwards, for easier updates.
 
 ## Claude Code (terminal, desktop or cloud)
 
@@ -21,7 +21,7 @@ The method is the same everywhere. Only the place proofs live, and how pressing 
 
 - **Interview, map, copy:** run as written, as a custom GPT or project instructions with these files attached.
 - **Proofs:** provide each proof as a self-contained file the person can open or preview in the app. Live shareable links may not be available; say so plainly.
-- **Press:** guide them to upload the chosen proof's files to a free static host, step by step, or hand off to a coding agent for own press.
+- **Press:** provide the chosen proof as one zip and walk them through `own-press.md`, which needs no coding tools.
 
 ## Codex and other coding agents · technical path
 
