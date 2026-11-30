@@ -2,7 +2,7 @@
 
 See the projects at [gimongo.com/labs](https://gimongo.com/labs/).
 
-Shareable projects from [Gimongo](https://gimongo.com), the design studio led by Greg Wong. Methods and tools from real client and studio work, released for anyone to use and adapt.
+Shareable projects from [Gimongo](https://gimongo.com), the design studio led by Greg Wong. Methods and tools evolved from real studio work, released for anyone to use and adapt.
 
 ## Projects
 
