@@ -1,6 +1,6 @@
 ---
 name: press-check
-description: Inspect a site before it goes live, the way a printer checks the first sheets before the full run. Reviews the whole run of changes since the last publish against the site's north star, checks navigation integrity, hierarchy and rhythm, content and voice, offer clarity, accessibility and speed, and whether it looks tastefully modern (no dated patterns or recent clichés), and catches drift, reversals and thrash from piecemeal edits. Returns a verdict (Ready, Ready with notes, Hold) with at most three issues. Use automatically before any "go to press" / publish / adopt, and whenever someone asks for a "press check", a pre-launch review, a UX or content strategy review, or "is this still on vision?". Works on any site; Gimongo Me calls it before every press.
+description: Inspect a site before it goes live, the way a printer checks the first sheets before the full run. Reviews the whole run of changes since the last publish against the site's north star, checks navigation integrity, hierarchy and rhythm, content and voice, offer clarity, accessibility and speed, and whether it looks tastefully modern (no dated patterns or recent clichés), maps where it reads as generated as a visual heat map, and catches drift, reversals and thrash from piecemeal edits. Returns a verdict (Ready, Ready with notes, Hold) with at most three issues. Use automatically before any "go to press" / publish / adopt, and whenever someone asks for a "press check", a pre-launch review, a UX or content strategy review, or "is this still on vision?". Works on any site; Gimongo Me calls it before every press.
 ---
 
 # Press Check
@@ -20,10 +20,11 @@ Be decisive and brief. You are a senior design partner, not a linter. Report the
 1. **Load the north star.** The site's brief: who it's for, the one action, the core line, how it should feel, what it must never be. Sources, in order: the Press Room (if one exists), a `DESIGN.md` or brief in the project, the Gimongo Me interview read-back. If none exists, write a five-line north star from the current site and ask the person to confirm it before checking.
 2. **Define the run.** Everything changed since the last publish. Read it from the Press Room ledger, the git history since the last deploy to the live branch, or the proof log. Group changes by intent, not by file.
 3. **Snapshot navigation and content.** Where you can run scripts, use `snapshot.cjs` (see `references/navigation.md` for where to get it) on the preview and on the live site, then `diff.cjs` to compare. Otherwise read the pages and list the same things by hand. See `references/navigation.md`.
-4. **Check each area** against `references/rubric.md`: vision fidelity, navigation integrity, hierarchy and rhythm, content and voice, offer clarity, accessibility and speed, and currency (tastefully modern, see `references/currency.md`). Rate each Strong, OK or Weak, with one line of evidence.
-5. **Check the run for drift.** Reversals of logged decisions, thrash, scope creep, and changes that each moved a little further from the north star. See `references/run-and-ledger.md`.
-6. **Decide and report** using `references/report.md`. At most three issues, most important first, each with evidence and a specific fix.
-7. **Record it.** Add the check and the run to the Press Room (see `references/press-room.md`) or the project's ledger, so the next press check knows what was decided.
+4. **Map the heat.** Find where the page reads as generated: stock phrasing, contrast framing, emoji labels, gradient text, purple glows, frosted cards, icon-in-a-circle grids. Where you can run scripts, use `heatmap.cjs` and share its review page; otherwise describe the warm spots in words. See `references/heat-map.md`.
+5. **Check each area** against `references/rubric.md`: vision fidelity, navigation integrity, hierarchy and rhythm, content and voice, offer clarity, accessibility and speed, and currency (tastefully modern, see `references/currency.md`). The heat map feeds content and currency. Rate each Strong, OK or Weak, with one line of evidence.
+6. **Check the run for drift.** Reversals of logged decisions, thrash, scope creep, and changes that each moved a little further from the north star. See `references/run-and-ledger.md`.
+7. **Decide and report** using `references/report.md`. At most three issues, most important first, each with evidence and a specific fix.
+8. **Record it.** Add the check and the run to the Press Room (see `references/press-room.md`) or the project's ledger, so the next press check knows what was decided.
 
 ## Verdicts
 

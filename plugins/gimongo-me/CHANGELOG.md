@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Press Check heat map: `tools/press-check/heatmap.cjs` paints warm red where a page reads as generated (stock phrasing, contrast framing, emoji labels, gradient text, violet glows, frosted cards, icon-in-a-circle grids) and writes a shareable review page with numbered notes. New reference `heat-map.md` covers the tells, scoring, and how to judge them, with or without the script.
 - Press Check installs on its own in Claude Code: `/plugin install press-check@gimongo-labs`. It reads the same skill folder, so there is one copy to maintain.
 - Marketplace entry for gimongo-me now matches its manifest version (0.1.2).
 

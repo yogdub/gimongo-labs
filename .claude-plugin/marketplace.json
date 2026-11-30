@@ -22,7 +22,7 @@
         "./"
       ],
       "version": "0.1.2",
-      "description": "Press Check on its own: a pre-publish review for any site. Reads every change since you last published and returns Ready, Ready with notes, or Hold, with up to three fixes.",
+      "description": "Press Check on its own: a pre-publish review for any site. Marks up where it reads as generated with a heat map, then returns Ready, Ready with notes, or Hold, with up to three fixes.",
       "author": {
         "name": "Gimongo LLC",
         "url": "https://gimongo.com"

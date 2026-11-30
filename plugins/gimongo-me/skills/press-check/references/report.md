@@ -16,6 +16,8 @@ Run since [last press date]: [2 to 5 intents, comma-separated]
 | Access & speed | Strong | Accessibility 100, first paint 1.0s on mobile |
 | Currency | Strong | Type-led, native transitions, no dated patterns or recent clichés |
 
+**Heat:** 4, reads as made. One light spot: uppercase section labels (kept, logged). [review page link]
+
 **Fix next**
 1. **Content:** the intensive form says "A few sentences is plenty" twice. Keep the helper line, cut it from the placeholder.
 2. ...
@@ -25,6 +27,7 @@ Run since [last press date]: [2 to 5 intents, comma-separated]
 
 Rules:
 - Verdict first, in bold.
+- When there is a heat map, give its score and link its review page right after the table. Lead with the picture where the medium allows it.
 - At most three "Fix next" items, most important first. Each names the place, the evidence, and the fix.
 - A Hold verdict lists the blocking issue first and asks one question: fix first, or publish anyway?
 - No praise paragraphs, no restating the rubric, no scores with decimals.

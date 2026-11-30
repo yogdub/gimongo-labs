@@ -1,0 +1,71 @@
+<!doctype html>
+<!-- Test fixture for heatmap.cjs: a deliberately typical generated landing page, written for this test. Not a real product. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lumora · AI-powered workflows</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: Inter, system-ui, -apple-system, sans-serif; background: #0b0a1a; color: #e9e7ff; }
+  header { display: flex; justify-content: space-between; align-items: center; padding: 20px 6vw; }
+  .logo { font-weight: 700; font-size: 20px; }
+  header nav a { color: #b9b4ff; margin-left: 20px; text-decoration: none; font-size: 15px; }
+  .hero { text-align: center; padding: 72px 6vw 64px; background: radial-gradient(60% 60% at 50% 0%, rgba(124, 58, 237, 0.45), transparent), linear-gradient(180deg, #1a1040, #0b0a1a); }
+  .badge { display: inline-block; padding: 6px 14px; border-radius: 999px; background: rgba(139, 92, 246, 0.2); border: 1px solid rgba(167, 139, 250, 0.5); font-size: 13px; }
+  .eyebrow { display: block; margin: 22px 0 10px; font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #a78bfa; }
+  h1 { font-size: clamp(36px, 6vw, 68px); line-height: 1.05; margin: 0 auto 18px; max-width: 14em; background: linear-gradient(90deg, #c4b5fd, #818cf8, #22d3ee); -webkit-background-clip: text; background-clip: text; color: transparent; }
+  .sub { max-width: 34em; margin: 0 auto 28px; color: #c7c3f0; font-size: 18px; line-height: 1.6; }
+  .cta { display: inline-block; padding: 14px 26px; border-radius: 12px; background: linear-gradient(90deg, #7c3aed, #6366f1); color: #fff; text-decoration: none; font-weight: 600; box-shadow: 0 0 40px rgba(124, 58, 237, 0.6); }
+  .ghost { display: inline-block; margin-left: 12px; color: #c4b5fd; }
+  .pulse { width: 10px; height: 10px; border-radius: 50%; background: #22d3ee; display: inline-block; margin-right: 8px; animation: p 1.6s infinite; }
+  @keyframes p { 50% { transform: scale(1.6); opacity: .4; } }
+  section { padding: 64px 6vw; }
+  h2 { text-align: center; font-size: 34px; margin: 0 0 12px; }
+  .center { text-align: center; max-width: 36em; margin: 0 auto 36px; color: #c7c3f0; line-height: 1.6; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+  .card { padding: 26px; border-radius: 18px; background: rgba(255, 255, 255, 0.06); border: 1px solid rgba(255, 255, 255, 0.12); backdrop-filter: blur(14px); box-shadow: 0 10px 30px rgba(0, 0, 0, 0.35); }
+  .icon { width: 48px; height: 48px; border-radius: 50%; display: grid; place-items: center; background: rgba(139, 92, 246, 0.25); margin-bottom: 14px; }
+  .card h3 { margin: 0 0 6px; }
+  .card p { margin: 0; color: #c7c3f0; line-height: 1.55; }
+  .quote { max-width: 40em; margin: 0 auto; text-align: center; font-size: 20px; line-height: 1.6; }
+  footer { padding: 40px 6vw; color: #8c87c0; font-size: 14px; text-align: center; }
+</style>
+</head>
+<body>
+  <header><span class="logo">Lumora</span><nav><a href="#">Features</a><a href="#">Pricing</a><a href="#">Blog</a></nav></header>
+
+  <div class="hero">
+    <span class="badge">✨ New: AI-powered insights</span>
+    <span class="eyebrow">The future of work</span>
+    <h1>Unlock your team’s full potential</h1>
+    <p class="sub">Lumora isn’t just another productivity tool — it’s a seamless, AI-powered workspace that helps you elevate every workflow and supercharge collaboration.</p>
+    <a class="cta" href="#">Get started</a><a class="ghost" href="#">Learn more →</a>
+    <p class="sub" style="margin-top:22px"><span class="pulse"></span>Trusted by 10,000+ innovative teams</p>
+  </div>
+
+  <section>
+    <span class="eyebrow" style="text-align:center">Features</span>
+    <h2>Everything you need. Nothing you don’t.</h2>
+    <p class="center">Whether you’re a startup or an enterprise, Lumora empowers you to streamline operations, harness real-time data and take your business to the next level — all in one place.</p>
+    <div class="grid">
+      <div class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="#c4b5fd"><circle cx="12" cy="12" r="8"/></svg></div><h3>🚀 Lightning fast</h3><p>Cutting-edge performance that scales effortlessly with your business.</p></div>
+      <div class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="#c4b5fd"><rect x="4" y="4" width="16" height="16" rx="4"/></svg></div><h3>🔒 Secure by design</h3><p>Robust, enterprise-grade security you can trust from day one.</p></div>
+      <div class="card"><div class="icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="#c4b5fd"><path d="M12 3l9 18H3z"/></svg></div><h3>⚡ Seamless integrations</h3><p>Connect the tools you already love and unleash a powerful, unified workflow.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <span class="eyebrow" style="text-align:center">Testimonials</span>
+    <p class="quote">“Lumora has completely transformed how our team works. It’s not just a tool, it’s a game-changer for our entire organization. We can’t imagine going back.”</p>
+  </section>
+
+  <section style="text-align:center">
+    <h2>Ready to transform your workflow?</h2>
+    <p class="center">Join thousands of teams who are already reimagining what’s possible.</p>
+    <a class="cta" href="#">Get started for free</a>
+  </section>
+
+  <footer>© 2026 Lumora. All rights reserved.</footer>
+</body>
+</html>

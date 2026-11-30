@@ -4,7 +4,7 @@ A snapshot records what a visitor can reach and read. Compare the preview with t
 
 ## With scripts (Claude Code, or any agent that can run Node and Playwright)
 
-The scripts live in the Gimongo Labs repository, at https://github.com/yogdub/gimongo-labs/tree/main/tools/press-check, under MIT. Download `snapshot.cjs` and `diff.cjs` into a working folder. If you can't download them, use the steps without scripts below.
+The scripts live in the Gimongo Labs repository, at https://github.com/yogdub/gimongo-labs/tree/main/tools/press-check, under MIT. Download `snapshot.cjs`, `diff.cjs` and `heatmap.cjs` into a working folder (`heatmap.cjs` is covered in `heat-map.md`). If you can't download them, use the steps without scripts below.
 
 ```bash
 node snapshot.cjs https://preview.example.com preview.json
