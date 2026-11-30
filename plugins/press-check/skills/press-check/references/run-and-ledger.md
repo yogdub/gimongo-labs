@@ -5,7 +5,6 @@
 A run is every change since the last publish. Review it as one body of work.
 
 Where to find it:
-- **Press Room:** the open run and its changes.
 - **Git:** commits on the working branch since the live branch, for example `git log --oneline origin/main..HEAD` and `git diff --stat origin/main...HEAD`.
 - **Gimongo Me:** the proof log since the last press.
 
@@ -22,7 +21,7 @@ Every accepted change gets one entry. The ledger is how a press check knows what
 
 Format: date · area · what changed · why, in the owner's words if possible · status (decided, trial, reverted).
 
-Keep it in the Press Room when there is one; otherwise in `press/ledger.md` in the project. A `DESIGN.md` decision history counts as a ledger.
+Keep it in `press/ledger.md` in the project. A `DESIGN.md` decision history counts as a ledger.
 
 ## Drift checks
 

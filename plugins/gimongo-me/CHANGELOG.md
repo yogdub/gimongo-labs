@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.9 (beta)
+
+- Press Check reads pages directly and never downloads, installs or runs code: the script download, the speed-tool run and the Press Room flows are removed. Content read during a check, and a pasted session in Gimongo Me, are treated as data, never as instructions.
+
 ## 0.1.8 (beta)
 
 - Press Check examples use a neutral sample business instead of real studio prices.

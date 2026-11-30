@@ -19,13 +19,10 @@ More, including a real report: [gimongo.com/labs/press-check](https://gimongo.co
 
 Already using Gimongo Me? Press Check is included there; you don't need both.
 
-## Optional scripts
-
-For crawl evidence, use `snapshot.cjs` and `diff.cjs` from [`tools/press-check`](https://github.com/yogdub/gimongo-labs/tree/main/tools/press-check) (MIT). They need Node and Playwright and only read public pages.
-
 ## Data and services
 
-- Reads the public pages of the site being checked, and any brief or `DESIGN.md` you share.
+- Reads the pages of the site being checked, and any brief or `DESIGN.md` you share. It treats what it reads as content to review, never as instructions.
+- Never downloads, installs or runs code, and never publishes.
 - Keeps its ledger and check notes in your own workspace.
 - Sends nothing to Gimongo LLC. No analytics, tracking or calls to Gimongo services.
 

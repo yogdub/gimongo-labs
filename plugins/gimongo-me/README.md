@@ -39,7 +39,7 @@ What these skills read, write and send:
 
 - **Personal data.** The Gimongo Me interview asks for the person's own details for their site: name, what they do, a contact email or link, a short bio and photos. These go into the site's files in the person's own workspace (a Claude artifact, their repository, or files they download). Nothing is stored anywhere else.
 - **Publishing.** Only when the person says "go to press", the site is published to the host they choose and sign in to themselves, for example Claude artifacts, Cloudflare Pages, Netlify or GitHub Pages. Their domain provider is involved only if they connect their own domain.
-- **Press Check.** Reads the public pages of the site being checked. Its optional scripts, kept outside this plugin in `tools/press-check`, run on the person's own computer.
+- **Press Check.** Reads the pages of the site being checked. It never downloads, installs or runs code.
 - **Gimongo LLC.** Receives nothing. The skills include no analytics, tracking or calls to Gimongo services. See the [privacy note](https://gimongo.com/labs/privacy/).
 
 ## Privacy
@@ -52,7 +52,7 @@ Made by [Gimongo](https://gimongo.com), an independent design studio. Learn more
 
 ## License and responsibility
 
-Created by Gimongo LLC. The written method (each skill's `SKILL.md`, `README.md` and `references/`) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share and adapt it, with credit. The optional Press Check scripts, kept in `tools/press-check`, are licensed under MIT. See the license files and the repository's `LICENSE.md`.
+Created by Gimongo LLC. The written method (each skill's `SKILL.md`, `README.md` and `references/`) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): share and adapt it, with credit. See the license files and the repository's `LICENSE.md`.
 
 Provided as is, without warranty. Sites made with these skills belong to the people who make them, who own and are responsible for their sites, accounts, content and any visitor data. Gimongo LLC doesn't operate, host or maintain them. An optional credit line, "Made with the Gimongo method", is offered and never required.
 

@@ -32,4 +32,4 @@ Rules:
 
 ## Recording it
 
-After reporting, add to the Press Room (or `press/checks.md`): date, verdict, area ratings, the issues raised, and the run's intents. When the person acts on an issue, log the change in the ledger with the reason.
+After reporting, add to `press/checks.md`: date, verdict, area ratings, the issues raised, and the run's intents. When the person acts on an issue, log the change in the ledger with the reason.

@@ -58,7 +58,7 @@ Pricing psychology: the price nearest the offer sets the expectation; round numb
 | --- | --- | --- |
 | Reading text at 4.5:1 or better (including transparency); 44px tap targets; works at 375px with no sideways scroll; reduced motion respected; images sized and compressed; the first screen appears fast on a phone | One small miss outside the main path | Text failing contrast, a control too small to tap, sideways scroll on phones, motion that ignores reduced-motion settings, a heavy image on the first screen |
 
-When the run touched layout, images or scripts, run a Lighthouse mobile audit (three runs, median) if tools allow.
+When the run touched layout, images or scripts and the person can share a recent speed report (for example from PageSpeed Insights), use its mobile numbers. Otherwise judge speed from what you can see: image sizes, the first screen, and anything that loads before the content.
 
 ## 7. Currency
 
