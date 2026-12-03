@@ -8,8 +8,8 @@ Shareable projects from [Gimongo](https://gimongo.com), the design studio led by
 
 | Project | What it is | Status |
 | --- | --- | --- |
-| [Gimongo Me](plugins/gimongo-me) | Two Claude skills: a phone-first studio session that proofs and publishes a site you own, and Press Check, a pre-publish review that catches drift | 0.1 beta |
-| [Press Check](plugins/press-check) | A Claude skill for an editorial review before you publish: quality check, content alignment, one verdict and up to three fixes. Works on any site; also included in Gimongo Me | 0.1 beta |
+| [Gimongo Me](plugins/gimongo-me) | Two Claude skills: a phone-first studio session that proofs and publishes a site you own, and Prepress, a pre-publish review that catches drift | 0.1 beta |
+| [Prepress](plugins/press-check) | A Claude skill for an editorial review before you publish: quality check, content alignment, one verdict and up to three fixes. Works on any site; also included in Gimongo Me | 0.1 beta |
 
 ## Install
 
@@ -17,7 +17,7 @@ Shareable projects from [Gimongo](https://gimongo.com), the design studio led by
 ```
 /plugin marketplace add yogdub/gimongo-labs
 /plugin install gimongo-me@gimongo-labs
-# or Press Check on its own:
+# or Prepress on its own:
 /plugin install press-check@gimongo-labs
 ```
 

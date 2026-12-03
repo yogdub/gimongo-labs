@@ -1,4 +1,4 @@
-# Press Check
+# Prepress
 
 A pre-publish review of the whole run of changes on a site: vision, navigation, hierarchy and rhythm, content and voice, offer clarity, accessibility and speed, and whether it looks tastefully modern. It catches drift, reversals and thrash from piecemeal edits, and returns a verdict (Ready, Ready with notes, Hold) with at most three fixes.
 

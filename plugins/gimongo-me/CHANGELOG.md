@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.14 (beta)
+
+- Press Check is now called Prepress. The skill's internal name, `press-check`, and the phrase "press check" are unchanged.
+
 ## 0.1.13 (beta)
 
 - Optional feedback rounds after the first proofs: keep, change and missing for every proof, plus new material, ideally by voice. Each round makes new proofs and updates the read-back if the vision moved. Repeat until they pick one. The proof sheet shows the round.

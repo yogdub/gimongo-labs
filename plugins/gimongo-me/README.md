@@ -5,7 +5,7 @@
 Two Claude skills by Gimongo LLC for creatives and consultants who want a site they own instead of a platform profile.
 
 - **Gimongo Me** is a studio session. Say "Gimongo me a site", answer eight plain questions, and get two or three working versions of your site to choose from. Riff on them in plain words. Nothing goes live until you say "go to press".
-- **Press Check** inspects a site before it goes live: vision, navigation, hierarchy, content and voice, offer clarity, accessibility and speed, and whether it looks tastefully modern. It catches drift from piecemeal edits and returns Ready, Ready with notes, or Hold. Gimongo Me runs it before every press, and it works on any site.
+- **Prepress** inspects a site before it goes live: vision, navigation, hierarchy, content and voice, offer clarity, accessibility and speed, and whether it looks tastefully modern. It catches drift from piecemeal edits and returns Ready, Ready with notes, or Hold. Gimongo Me runs it before every press, and it works on any site.
 
 ## Install
 
@@ -41,7 +41,7 @@ What these skills read, write and send:
 
 - **Personal data.** The Gimongo Me interview asks for the person's own details for their site: name, what they do, a contact email or link, a short bio and photos. These go into the site's files in the person's own workspace (a Claude artifact, their repository, or files they download). Nothing is stored anywhere else.
 - **Publishing.** Only when the person says "go to press", the site is published to the host they choose and sign in to themselves, for example Claude artifacts, Cloudflare Pages, Netlify or GitHub Pages. Their domain provider is involved only if they connect their own domain.
-- **Press Check.** Reads the pages of the site being checked. It never downloads, installs or runs code.
+- **Prepress.** Reads the pages of the site being checked. It never downloads, installs or runs code.
 - **Gimongo LLC.** Receives nothing. The skills include no analytics, tracking or calls to Gimongo services. See the [privacy note](https://gimongo.com/labs/privacy/).
 
 ## Privacy

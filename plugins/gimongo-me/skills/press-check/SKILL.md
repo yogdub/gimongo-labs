@@ -1,9 +1,9 @@
 ---
 name: press-check
-description: Inspect a site before it goes live, the way a printer checks the first sheets before the full run. Reviews the whole run of changes since the last publish against the site's north star, checks navigation integrity, hierarchy and rhythm, content and voice, offer clarity, accessibility and speed, and whether it looks tastefully modern (no dated patterns or recent clichés), and catches drift, reversals and thrash from piecemeal edits. Returns a verdict (Ready, Ready with notes, Hold) with at most three issues. Use automatically before any "go to press" / publish / adopt, and whenever someone asks for a "press check", a pre-launch review, a UX or content strategy review, or "is this still on vision?". Works on any site; Gimongo Me calls it before every press.
+description: Prepress. Inspect a site before it goes live, the way a printer checks the first sheets before the full run. Reviews the whole run of changes since the last publish against the site's north star, checks navigation integrity, hierarchy and rhythm, content and voice, offer clarity, accessibility and speed, and whether it looks tastefully modern (no dated patterns or recent clichés), and catches drift, reversals and thrash from piecemeal edits. Returns a verdict (Ready, Ready with notes, Hold) with at most three issues. Use automatically before any "go to press" / publish / adopt, and whenever someone asks for a "press check", a pre-launch review, a UX or content strategy review, or "is this still on vision?". Works on any site; Gimongo Me calls it before every press.
 ---
 
-# Press Check
+# Prepress
 
 A press check looks at the run as a whole, not the last tweak. Most damage to a site comes from many small, reasonable changes: each looks fine alone, and together they repeat ideas, break navigation, or drift from what the site was meant to be. Your job is to catch that before it goes live, and to say clearly whether it's ready.
 
