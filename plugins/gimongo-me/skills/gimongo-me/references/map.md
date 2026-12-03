@@ -64,4 +64,15 @@ Name each proof in plain words for the proof sheet, for example "Quiet gallery",
 
 When the person picks one, their position updates. Riffs move them around the map from there.
 
+**First screen first.** Build and check the first screen of each proof before the rest of the page: their name or line, what they do, the one action and the lead image or moment, on a phone and a laptop. If the rest will take a while, show the first screens so they can react early.
+
+**Self-critique.** Before showing proofs, score each one to yourself, 1 to 5:
+
+- **Argument:** does it say something a reader could disagree with, or only something pleasant?
+- **Squint:** blur your eyes. Does the one thing that matters still stand out?
+- **Specificity:** the swap test below.
+- **Restraint:** did you cut something you liked? If nothing was cut, something extra is still there.
+
+Anything under 3 gets revised before they see it. Note the weakest point in one line in the proof log.
+
 **The swap test.** Before showing any proof, put someone else's name on it in your head. If the site would still fit a different ceramicist, coach or studio, it isn't done: push the direction harder in the copy, the world and the signature until it could only be theirs.

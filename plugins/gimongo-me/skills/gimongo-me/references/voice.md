@@ -83,5 +83,5 @@ Record each confirmed line and phrase in the voice note so later proofs keep it.
 ## Never
 
 - Never fill a gap with generic copy to keep things moving. Leave a marked gap and ask.
-- Never "improve" a line they've confirmed into something smoother and less theirs.
+- Never "improve" a line they've confirmed into something smoother and less theirs. Confirmed lines are exempt from the slop check: their words win.
 - Never quote a transcript on the site without their confirming the exact words.

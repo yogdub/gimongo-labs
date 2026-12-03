@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.16 (beta)
+
+- Rule tiers (floor, reflex, finish): reflexes can be kept on purpose with a reason, recorded on the proof sheet. New floor rules: no fake send, and a first screen that lands. First screen first, a self-critique before showing proofs, three new tells, and confirmed words exempt from the copy checks. Prepress reads cold first and holds on floor failures. Adapted from Hallmark, MIT.
+
 ## 0.1.15 (beta)
 
 - A five-line direction after placement (person, character, world, moments, signature), the swap test before any proof, AI visual tells paired with fixes, and a polish pass that decides how much a proof needs and fixes in order. Prepress applies the swap test to vision. Adapted from unslop by Damir Sokolovsky, CC BY 4.0.

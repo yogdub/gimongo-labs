@@ -12,6 +12,8 @@ Does the site still do what the north star says, for whom it says, in the way it
 
 Ask: if the owner read only the first screen, would they recognize their brief?
 
+Floor checks, any of which makes the verdict Hold: a form or button that confirms ("Sent", "Thanks") with nothing receiving it; an invented client, quote, number or claim; the name or line, what they do and the one action not all visible on the first screen of a phone and a laptop.
+
 Then the swap test: put another name on the site. If it would still fit a different person or business in the same field, rate Vision no better than OK and name the generic parts.
 
 ## 2. Navigation integrity

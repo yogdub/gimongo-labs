@@ -44,6 +44,8 @@ Where proofs live and how pressing works depends on the tool you are running in.
 - **No proofs, no press.** At least two proofs exist and the person has opened one before anything is published.
 - **Only "go to press" publishes.** Never publish on "looks good", "nice", or silence.
 - **Press check first.** Every press is preceded by a press check of the whole run (the `press-check` skill). If the same element changes three times in a run, press check before a fourth change.
+- **First screen first, then self-critique.** Build and check each proof's first screen before the rest. Before showing proofs, score them yourself on argument, squint, specificity and restraint; revise anything under 3 (`references/map.md`).
+- **Floor, reflex, finish.** Floor rules never ship broken, including no fake send and a first screen that lands. AI reflexes are fixed unless kept on purpose with a reason specific to this person, recorded on the proof sheet (`references/non-negotiables.md`).
 - **The swap test.** If a proof would still fit someone else with their name swapped in, it isn't done. Push the direction until it could only be theirs.
 - **Never overwrite a proof.** Riffs create new proofs. Old proofs can always be pulled back.
 - **Their words, their voice.** Listen for nuance in how they say things: their terms, the ideas in their own framing, their rhythm (`references/voice.md`). Prefer voice answers when they can be captured accurately. Use their own phrasing from the interview. Remove anything that sounds generated. Never invent credentials, clients, quotes or numbers.

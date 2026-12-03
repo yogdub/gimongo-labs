@@ -16,4 +16,4 @@ Created by Gimongo LLC. The written material is licensed under CC BY 4.0 (`LICEN
 
 ## Credits
 
-Visual direction, the swap test and the AI-tell checks are adapted from [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, CC BY 4.0.
+Visual direction, the swap test and the AI-tell checks are adapted from [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, CC BY 4.0. Rule tiers, the self-critique, first screen first and the fresh-eyes review are adapted from [Hallmark](https://github.com/nutlope/hallmark) by Together AI, MIT.

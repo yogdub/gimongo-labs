@@ -2,6 +2,18 @@
 
 Gimongo Me is opinionated about craft and open about aesthetics. Every proof meets these, whatever the shape or style. Check them before showing any proof.
 
+## How the rules bind
+
+Rules come in three tiers, so taste can win where it should and nothing important slips.
+
+- **Floor: never ships.** Reading contrast, a visible keyboard focus, reduced motion respected, nothing scrolling sideways on a phone, nothing invented (clients, quotes, numbers, awards, claims), and these two:
+  - **No fake send.** A form or button never says "Sent", "Thanks" or "You're on the list" unless something real receives it. If there's no way to receive messages yet, use a plain email link instead.
+  - **The first screen lands.** Their name or line, what they do, and the one action are all visible on a phone and on a laptop without scrolling.
+- **Reflex: the defaults AI falls into.** Everything under "Avoid generated-looking design" below, and the shapes in the slop check in `voice.md`. Fix them, unless there's a reason specific to this person, in a sentence that mentions their work. Then keep it on purpose and record it on the proof sheet under "Kept on purpose". The same rule kept three times is their house style: add it to the direction's signature and stop counting it.
+- **Finish: craft detail.** Spacing nudges, small alignment, rhythm. Note and fix when there's time; never block a proof on them.
+
+Words the person insists on are their material, not output. A line they've confirmed is exempt from the copy checks.
+
 ## Craft
 
 1. **One expressive move per screen.** One thing is allowed to be bold (a statement, an image, a color, a texture). Everything around it is calm and disciplined, so the move registers.
@@ -61,6 +73,9 @@ Unless the person asks for it, none of these. Each pairs the tell with what to d
 - "Trusted by", star rows or avatar dots without a source → ask if it's real; make it specific with their permission, or remove it.
 - Stock robots, glowing brains, abstract 3D shapes, filler illustration → their real work, or nothing.
 - Every element highlighted, so nothing stands out → one accent, used once or twice per screen.
+- An email sign-up tacked onto the end of every page → end on their one action, unless a mailing list is the point.
+- A dead empty band under the first screen → let the first screen fill the view, or let their work start higher.
+- One fact (a price, a date, a count) repeated in four or more sections → say it once where it matters.
 
 Richness goes into one or two moments of content, their work or their line, never spread over the buttons, borders and backgrounds.
 
