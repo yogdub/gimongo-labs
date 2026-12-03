@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.17 (beta)
+
+- Listing description leads with the promise: a site that could only be yours.
+
 ## 0.1.16 (beta)
 
 - Rule tiers (floor, reflex, finish): reflexes can be kept on purpose with a reason, recorded on the proof sheet. New floor rules: no fake send, and a first screen that lands. First screen first, a self-critique before showing proofs, three new tells, and confirmed words exempt from the copy checks. Prepress reads cold first and holds on floor failures. Adapted from Hallmark, MIT.

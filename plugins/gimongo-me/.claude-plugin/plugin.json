@@ -1,8 +1,8 @@
 {
   "name": "gimongo-me",
   "displayName": "Gimongo Me",
-  "version": "0.1.16",
-  "description": "Your site, proofed on your phone and launched as your own. Answer eight plain questions and see a first working version in about 10 minutes, right from your phone, then refine it in plain words. When you're ready, it guides you step by step through your domain and free hosting, with no technical background needed. Prepress reviews every change before anything goes live.",
+  "version": "0.1.17",
+  "description": "A site that could only be yours. Answer eight plain questions and see a first working version in about 10 minutes, right from your phone. Refine it in your own words, then publish to your own domain with step-by-step help, no technical background needed. Prepress reviews every change before anything goes live.",
   "author": {
     "name": "Gimongo LLC",
     "url": "https://gimongo.com"
