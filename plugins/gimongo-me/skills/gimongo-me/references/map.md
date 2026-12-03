@@ -40,6 +40,18 @@ Tell the person their shape in one plain sentence, for example: "You're a Practi
 | **Proof** | Images and projects | Projects as evidence of thinking | Results, process steps, testimonials they provide |
 | **Living mark source** | Their medium: grain for film, ink for illustration, paper for writing | Their method or medium | Their process, drawn as a quiet pattern |
 
+## The direction
+
+Once their shape is confirmed, write five short lines before making any proof. Every proof follows them; only the position on the map changes between proofs.
+
+- **Person:** what they do and for whom, from the read-back.
+- **Character:** two or three concrete words from their answers, like "warm, unhurried, exact". Never clean, modern, sleek, minimal or premium: those describe every template. If those are the words they gave, ask what they mean ("clean like a gallery, or clean like a spreadsheet?") and use the answer.
+- **World:** the place or material their work belongs to: a kiln yard, a darkroom, a print shop, a kitchen pass, a courtroom. The world tints the neutrals, picks the accent, sets how photos are treated, and is where the living mark comes from.
+- **Moments:** the one or two places on the site where richness goes, usually their best work or their line. Everything around them stays quiet.
+- **Signature:** one small detail only they would have, used the same way everywhere. Usually the living mark.
+
+Tell them the world and the character in one sentence ("Your site lives in a kiln yard: warm clay neutrals, glaze green for the one action, your bowls as the moment") and let them correct it. Add both to the proof sheet.
+
 ## Pulling proofs from the map
 
 Make each proof a different position, so the choice is real:
@@ -51,3 +63,5 @@ Make each proof a different position, so the choice is real:
 Name each proof in plain words for the proof sheet, for example "Quiet gallery", "Statement first", "Method up front". Never name them by position numbers.
 
 When the person picks one, their position updates. Riffs move them around the map from there.
+
+**The swap test.** Before showing any proof, put someone else's name on it in your head. If the site would still fit a different ceramicist, coach or studio, it isn't done: push the direction harder in the copy, the world and the signature until it could only be theirs.

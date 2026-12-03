@@ -13,3 +13,7 @@ Works on any site. Gimongo Me runs it before every press. Start with `SKILL.md`.
 ## License
 
 Created by Gimongo LLC. The written material is licensed under CC BY 4.0 (`LICENSE`). Provided as is, without warranty. Gimongo LLC doesn't operate, host or maintain sites reviewed with it.
+
+## Credits
+
+Visual direction, the swap test and the AI-tell checks are adapted from [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, CC BY 4.0.

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.15 (beta)
+
+- A five-line direction after placement (person, character, world, moments, signature), the swap test before any proof, AI visual tells paired with fixes, and a polish pass that decides how much a proof needs and fixes in order. Prepress applies the swap test to vision. Adapted from unslop by Damir Sokolovsky, CC BY 4.0.
+
 ## 0.1.14 (beta)
 
 - Press Check is now called Prepress. The skill's internal name, `press-check`, and the phrase "press check" are unchanged.

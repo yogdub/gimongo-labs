@@ -48,4 +48,19 @@ Every proof is built on today's platform, with restraint, and never chases a tre
 
 ## Avoid generated-looking design
 
-Unless the person asks for it: no purple-to-blue gradients, no glowing blobs, no gradient text, no emoji as section markers, no everything-centered layouts, no identical rounded cards with shadows everywhere, no uppercase tracked labels over every heading.
+Unless the person asks for it, none of these. Each pairs the tell with what to do instead.
+
+- Violet, purple-to-blue or pink gradients on backgrounds, buttons or cards → one quiet surface from the world's neutrals, accent only where it means something.
+- Gradient or shimmering text → solid text.
+- Colored glows, neon borders, blurred color blobs or orbs behind content → nothing; depth from quiet surface steps and hairlines.
+- Emoji or sparkles as icons, section markers or decoration → one line icon set, or no icon.
+- Uppercase, widely tracked labels over every heading → sentence case.
+- Pill badges above the headline ("New", "Introducing") → remove, or one quiet text link if it's real news.
+- Everything stacked and centered, headline over buttons over picture → an asymmetric layout led by their work or their line.
+- Identical rounded cards with shadows in a row → vary size and rhythm; let one moment lead.
+- "Trusted by", star rows or avatar dots without a source → ask if it's real; make it specific with their permission, or remove it.
+- Stock robots, glowing brains, abstract 3D shapes, filler illustration → their real work, or nothing.
+- Every element highlighted, so nothing stands out → one accent, used once or twice per screen.
+
+Richness goes into one or two moments of content, their work or their line, never spread over the buttons, borders and backgrounds.
+

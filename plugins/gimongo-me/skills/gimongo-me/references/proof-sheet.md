@@ -86,7 +86,7 @@ Copy this file as is, then fill in only the JSON inside `<script id="session">`.
   "updated": "",
   "step": 1,
   "next": "",
-  "vision": { "you": "", "for": "", "action": "", "line": "", "value": "", "feels": "", "never": "" },
+  "vision": { "you": "", "for": "", "action": "", "line": "", "value": "", "feels": "", "world": "", "never": "" },
   "shape": "",
   "words": [],
   "scores": [ { "section": "", "you": 0, "idea": 0, "finish": 0, "round": 1 } ],
@@ -109,7 +109,7 @@ Copy this file as is, then fill in only the JSON inside `<script id="session">`.
   const font = (f) => /^[\w\s,"'-]{1,80}$/.test(f || '') ? f : 'inherit';
   const url = (u) => /^https?:\/\//.test(u || '') ? esc(u) : '';
   const v = S.vision || {};
-  const rows = [['You', v.you], ['For', v.for], ['They should', v.action], ['Your line', v.line], ['Your value', v.value], ['Feels like', v.feels], ['Never', v.never]].filter(([, x]) => x);
+  const rows = [['You', v.you], ['For', v.for], ['They should', v.action], ['Your line', v.line], ['Your value', v.value], ['Feels like', v.feels], ['World', v.world], ['Never', v.never]].filter(([, x]) => x);
   const proofs = (S.proofs || []).filter((p) => p.name);
   const lastRound = Math.max(0, ...(S.scores || []).map((x) => x.round || 0));
   const scores = (S.scores || []).filter((x) => x.section && (x.round || 0) === lastRound);

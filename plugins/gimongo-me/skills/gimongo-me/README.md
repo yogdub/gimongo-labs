@@ -37,3 +37,7 @@ The person whose site it is owns their site, accounts, domain and content, and i
 ## Status
 
 Phase 1: the method (interview, map, proofs and press rules, vocabulary, non-negotiables, adapters). Starter sections, living mark recipes, press notes and the press handoff follow in later phases.
+
+## Credits
+
+Visual direction, the swap test and the AI-tell checks are adapted from [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, CC BY 4.0.

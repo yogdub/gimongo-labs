@@ -54,6 +54,12 @@ If a request would break a non-negotiable (for example, text too light to read),
 
 Once they choose a proof, refine it in small steps: wording, image order, one spacing or size change at a time. Show before and after. Keep every step as its own proof so nothing is lost.
 
+Before a polish pass, look at the proof honestly and decide how much it needs:
+
+- **A lot:** several tells from `non-negotiables.md` across color, type and copy. Fix in this order, each across the whole page before the next: spacing, color, icons, copy, type, layout, details, visuals, motion. Spacing first, because everything reads differently once the rhythm is right; copy before type, because the length of a line decides its size.
+- **A little:** fix only what you found, and keep the direction.
+- **Nothing:** say so, and offer two or three small refinements at most. Never change a good page just to make it different.
+
 ## Go to press
 
 Only these words, or a clear equivalent, publish: "go to press", "publish it", "make it live", "ship it". Never publish on "looks good", "I like it", or silence. If it's unclear, ask: "Want me to go to press with proof 6?"

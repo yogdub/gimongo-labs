@@ -12,6 +12,8 @@ Does the site still do what the north star says, for whom it says, in the way it
 
 Ask: if the owner read only the first screen, would they recognize their brief?
 
+Then the swap test: put another name on the site. If it would still fit a different person or business in the same field, rate Vision no better than OK and name the generic parts.
+
 ## 2. Navigation integrity
 
 Can every visitor get everywhere they need, and back?

@@ -41,3 +41,7 @@ Created by Gimongo LLC. The written method is licensed under CC BY 4.0. Provided
 ## Maintenance
 
 This skill folder is a copy of `plugins/gimongo-me/skills/press-check`. Keep them identical: edit one, then run `tools/sync-press-check.sh`.
+
+## Credits
+
+Visual direction, the swap test and the AI-tell checks are adapted from [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, CC BY 4.0.

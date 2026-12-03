@@ -61,3 +61,7 @@ Provided as is, without warranty. Sites made with these skills belong to the peo
 This is a beta. Feedback and issues are welcome in [Issues](https://github.com/yogdub/gimongo-labs/issues), or at labs@gimongo.com.
 
 Built on the method behind [Gimongo](https://gimongo.com).
+
+## Credits
+
+Visual direction, the swap test and the AI-tell checks are adapted from [unslop](https://github.com/heydamir/unslop) by Damir Sokolovsky, CC BY 4.0.
